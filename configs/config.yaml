@@ -1,0 +1,82 @@
+# CivicLens Experiment & Pipeline Configuration
+
+project:
+  name: "CivicLens"
+  seed: 42
+  seeds_multi: [42, 101, 2024]
+
+paths:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  annotations_dir: "data/annotations"
+  splits_dir: "data/splits"
+  models_dir: "models"
+  reports_dir: "reports"
+  figures_dir: "reports/figures"
+  metrics_dir: "reports/metrics"
+  ablation_dir: "reports/ablation"
+  db_path: "data/civiclens.db"
+
+hardware:
+  prefer_device: "auto"  # auto -> mps if available, else cuda, else cpu
+  num_workers: 0
+
+datasets:
+  bbmp:
+    url: "https://github.com/Vonter/bbmp-citizen-grievances/raw/main/data/citizen-grievances.parquet"
+    sample_limit: 50000  # configurable for memory/compute efficiency
+  nyc311:
+    url: "https://data.cityofnewyork.us/resource/erm2-nwe9.csv"
+    limit: 25000
+  comi_lingua:
+    ner_train_url: "https://raw.githubusercontent.com/lingo-iitgn/COMI-LINGUA/main/NER_train.csv"
+    ner_test_url: "https://raw.githubusercontent.com/lingo-iitgn/COMI-LINGUA/main/NER_test.csv"
+    tn_train_url: "https://raw.githubusercontent.com/lingo-iitgn/COMI-LINGUA/main/TN_train.csv"
+    tn_test_url: "https://raw.githubusercontent.com/lingo-iitgn/COMI-LINGUA/main/TN_test.csv"
+    mli_train_url: "https://raw.githubusercontent.com/lingo-iitgn/COMI-LINGUA/main/MLI_train.csv"
+    mli_test_url: "https://raw.githubusercontent.com/lingo-iitgn/COMI-LINGUA/main/MLI_test.csv"
+
+taxonomy:
+  categories:
+    - "Water Supply"
+    - "Electricity"
+    - "Roads & Infrastructure"
+    - "Sanitation & Waste"
+    - "Drainage & Sewage"
+    - "Public Health"
+    - "Transportation & Traffic"
+    - "Environment & Trees"
+    - "Public Safety"
+    - "Other"
+  urgency_levels:
+    - "Low"
+    - "Medium"
+    - "High"
+    - "Critical"
+
+training:
+  dev:
+    max_samples: 8000
+    epochs: 5
+    batch_size: 32
+    lr: 0.001
+    embed_dim: 64
+    hidden_dim: 64
+  full:
+    max_samples: 40000
+    epochs: 12
+    batch_size: 64
+    lr: 0.001
+    embed_dim: 128
+    hidden_dim: 128
+
+uncertainty:
+  confidence_threshold: 0.55
+  entropy_threshold: 1.50
+  ood_distance_percentile: 95
+
+duplicates:
+  semantic_model: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  top_k: 5
+  default_threshold: 0.48

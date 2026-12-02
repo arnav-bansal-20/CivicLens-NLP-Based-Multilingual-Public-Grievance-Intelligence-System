@@ -1,0 +1,22 @@
+{
+  "keyword_baseline": {
+    "macro_f1": 0.6619,
+    "critical_recall": 0.5714,
+    "critical_precision": 0.6667,
+    "under_prioritization_rate": 0.25,
+    "ordinal_mae": 0.7083
+  },
+  "hybrid_context_aware": {
+    "macro_f1": 0.5485,
+    "critical_recall": 0.5714,
+    "critical_precision": 0.8,
+    "under_prioritization_rate": 0.4167,
+    "ordinal_mae": 0.5833
+  },
+  "tuned_thresholds": [
+    0.5,
+    0.5,
+    0.25
+  ],
+  "eval_samples": 24
+}

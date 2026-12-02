@@ -1,0 +1,4326 @@
+{
+  "comparison": [
+    {
+      "method": "LDA",
+      "n_topics": 8,
+      "umass_coherence": -2.5198,
+      "silhouette": null,
+      "davies_bouldin": null
+    },
+    {
+      "method": "NMF",
+      "n_topics": 8,
+      "umass_coherence": -1.6321,
+      "silhouette": null,
+      "davies_bouldin": null
+    },
+    {
+      "method": "KMeans (Norm SVD)",
+      "n_topics": 8,
+      "umass_coherence": null,
+      "silhouette": 0.2726,
+      "davies_bouldin": 1.956
+    },
+    {
+      "method": "DBSCAN (Cosine Norm SVD)",
+      "n_topics": 11,
+      "umass_coherence": null,
+      "silhouette": 0.1076,
+      "davies_bouldin": 1.5583
+    }
+  ],
+  "topics": [
+    {
+      "topic_id": 0,
+      "label": "Streetlight & Electrical",
+      "keywords": [
+        "street light",
+        "light",
+        "light not",
+        "not working",
+        "working",
+        "not",
+        "street",
+        "bommanahalli"
+      ],
+      "document_count": 814,
+      "top_locations": [
+        {
+          "location": "Horamavu, Mahadevapura",
+          "count": 20
+        },
+        {
+          "location": "Ullalu, RRNagar",
+          "count": 18
+        },
+        {
+          "location": "Ramamurthy Nagar, Mahadevapura",
+          "count": 17
+        }
+      ]
+    },
+    {
+      "topic_id": 1,
+      "label": "Solid Waste & Sanitation",
+      "keywords": [
+        "not arrived",
+        "garbage vehicle",
+        "vehicle not",
+        "arrived",
+        "vehicle",
+        "garbage",
+        "not",
+        "mahadevapura"
+      ],
+      "document_count": 267,
+      "top_locations": [
+        {
+          "location": "Bellandur, Mahadevapura",
+          "count": 13
+        },
+        {
+          "location": "Jakkur, Yelahanka",
+          "count": 8
+        },
+        {
+          "location": "HSR Layout, Bommanahalli",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "topic_id": 2,
+      "label": "Trees, Parks & Animal Control",
+      "keywords": [
+        "entire building",
+        "entire",
+        "building",
+        "bronx",
+        "avenue bronx",
+        "avenue",
+        "manhattan",
+        "street bronx"
+      ],
+      "document_count": 379,
+      "top_locations": [
+        {
+          "location": "BROADWAY, MANHATTAN",
+          "count": 11
+        },
+        {
+          "location": "EAST  187 STREET, BRONX",
+          "count": 6
+        },
+        {
+          "location": "3 AVENUE, BRONX",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "topic_id": 3,
+      "label": "Solid Waste & Sanitation",
+      "keywords": [
+        "garbage dump",
+        "dump",
+        "garbage",
+        "south",
+        "nagar",
+        "bommanahalli",
+        "nagar south",
+        "east"
+      ],
+      "document_count": 413,
+      "top_locations": [
+        {
+          "location": "Begur, Bommanahalli",
+          "count": 19
+        },
+        {
+          "location": "Uttarahalli, Bommanahalli",
+          "count": 11
+        },
+        {
+          "location": "HSR Layout, Bommanahalli",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "topic_id": 4,
+      "label": "Noise & Environmental Nuisance",
+      "keywords": [
+        "loud",
+        "music party",
+        "party",
+        "loud music",
+        "music",
+        "avenue",
+        "manhattan",
+        "avenue manhattan"
+      ],
+      "document_count": 178,
+      "top_locations": [
+        {
+          "location": "MANHATTAN",
+          "count": 9
+        },
+        {
+          "location": "2 AVENUE, MANHATTAN",
+          "count": 4
+        },
+        {
+          "location": "KENT AVENUE, BROOKLYN",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "topic_id": 5,
+      "label": "Trees, Parks & Animal Control",
+      "keywords": [
+        "nagar",
+        "trees",
+        "removal",
+        "dead",
+        "fallen trees",
+        "removal dead",
+        "dead fallen",
+        "nagar east"
+      ],
+      "document_count": 797,
+      "top_locations": [
+        {
+          "location": "Ramamurthy Nagar, Mahadevapura",
+          "count": 26
+        },
+        {
+          "location": "Horamavu, Mahadevapura",
+          "count": 23
+        },
+        {
+          "location": "Bellandur, Mahadevapura",
+          "count": 22
+        }
+      ]
+    },
+    {
+      "topic_id": 6,
+      "label": "Parking & Traffic Violations",
+      "keywords": [
+        "brooklyn",
+        "street brooklyn",
+        "avenue",
+        "avenue brooklyn",
+        "blocked",
+        "street",
+        "queens",
+        "hydrant"
+      ],
+      "document_count": 918,
+      "top_locations": [
+        {
+          "location": "83 STREET, BROOKLYN",
+          "count": 12
+        },
+        {
+          "location": "BROOKLYN",
+          "count": 12
+        },
+        {
+          "location": "50 AVENUE, QUEENS",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "topic_id": 7,
+      "label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "keywords": [
+        "rrnagar",
+        "nagar rrnagar",
+        "rajarajeshwari",
+        "rajarajeshwari nagar",
+        "jnanabharathi rrnagar",
+        "jnanabharathi",
+        "working rajarajeshwari",
+        "nagar"
+      ],
+      "document_count": 234,
+      "top_locations": [
+        {
+          "location": "Rajarajeshwari Nagar, RRNagar",
+          "count": 60
+        },
+        {
+          "location": "Jnanabharathi Ward, RRNagar",
+          "count": 44
+        },
+        {
+          "location": "Hemmigepura, RRNagar",
+          "count": 37
+        }
+      ]
+    }
+  ],
+  "temporal_trends": [
+    {
+      "period": "2026-11",
+      "topic": 0,
+      "count": 12
+    },
+    {
+      "period": "2026-11",
+      "topic": 1,
+      "count": 4
+    },
+    {
+      "period": "2026-11",
+      "topic": 2,
+      "count": 371
+    },
+    {
+      "period": "2026-11",
+      "topic": 3,
+      "count": 4
+    },
+    {
+      "period": "2026-11",
+      "topic": 4,
+      "count": 177
+    },
+    {
+      "period": "2026-11",
+      "topic": 5,
+      "count": 17
+    },
+    {
+      "period": "2026-11",
+      "topic": 6,
+      "count": 884
+    },
+    {
+      "period": "2026-12",
+      "topic": 2,
+      "count": 2
+    },
+    {
+      "period": "2026-12",
+      "topic": 4,
+      "count": 1
+    },
+    {
+      "period": "2026-12",
+      "topic": 5,
+      "count": 1
+    },
+    {
+      "period": "2026-12",
+      "topic": 6,
+      "count": 19
+    }
+  ],
+  "emerging_alerts": [],
+  "embedding_points": [
+    {
+      "x": 0.1014,
+      "y": -0.0399,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Commercial Overnight Parking at 184 STREET, QUEENS",
+      "location": "184 STREET, QUEENS"
+    },
+    {
+      "x": 0.2247,
+      "y": 0.8958,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Visvesvarapuram, South",
+      "location": "Visvesvarapuram, South"
+    },
+    {
+      "x": 0.1262,
+      "y": -0.0503,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Crosswalk at COMMERCIAL STREET, BROOKLYN",
+      "location": "COMMERCIAL STREET, BROOKLYN"
+    },
+    {
+      "x": 0.1156,
+      "y": 0.3141,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Uttarahalli, Bommanahalli",
+      "location": "Uttarahalli, Bommanahalli"
+    },
+    {
+      "x": 0.075,
+      "y": -0.0358,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at 98 STREET, QUEENS",
+      "location": "98 STREET, QUEENS"
+    },
+    {
+      "x": 0.0122,
+      "y": -0.0086,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Clothing/Glasses at 7 AVENUE, MANHATTAN",
+      "location": "7 AVENUE, MANHATTAN"
+    },
+    {
+      "x": 0.876,
+      "y": -0.1291,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Yelachenahalli, Bommanahalli",
+      "location": "Yelachenahalli, Bommanahalli"
+    },
+    {
+      "x": 0.1403,
+      "y": -0.0452,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Pedestrian Ramp Defective at WASHINGTON STREET, MANHATTAN",
+      "location": "WASHINGTON STREET, MANHATTAN"
+    },
+    {
+      "x": 0.7848,
+      "y": -0.0704,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near BTM Layout, South",
+      "location": "BTM Layout, South"
+    },
+    {
+      "x": 0.1091,
+      "y": -0.0016,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "No Access at SOUTH 2 STREET, BROOKLYN",
+      "location": "SOUTH 2 STREET, BROOKLYN"
+    },
+    {
+      "x": 0.877,
+      "y": -0.1632,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Kaveripura, West",
+      "location": "Kaveripura, West"
+    },
+    {
+      "x": 0.0816,
+      "y": 0.0829,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Footpath near Thanisandra, Yelahanka",
+      "location": "Thanisandra, Yelahanka"
+    },
+    {
+      "x": 0.8808,
+      "y": -0.1186,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Basavanapura, Mahadevapura",
+      "location": "Basavanapura, Mahadevapura"
+    },
+    {
+      "x": 0.1095,
+      "y": 0.1315,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "footpath encroachment near Vignana Nagar, Mahadevapura",
+      "location": "Vignana Nagar, Mahadevapura"
+    },
+    {
+      "x": 0.0944,
+      "y": -0.0386,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at CROWN STREET, BROOKLYN",
+      "location": "CROWN STREET, BROOKLYN"
+    },
+    {
+      "x": 0.2765,
+      "y": 0.1214,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Public dustbins not cleaned near Cottonpet, West",
+      "location": "Cottonpet, West"
+    },
+    {
+      "x": 0.1147,
+      "y": 0.1393,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Khata / Ekhata mutation / transfer near Kumaraswamy Layout, South",
+      "location": "Kumaraswamy Layout, South"
+    },
+    {
+      "x": 0.0352,
+      "y": 0.048,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Road side drains near Attiguppe, South",
+      "location": "Attiguppe, South"
+    },
+    {
+      "x": 0.0696,
+      "y": 0.0028,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Broken Sidewalk at PROSPECT PARK WEST, BROOKLYN",
+      "location": "PROSPECT PARK WEST, BROOKLYN"
+    },
+    {
+      "x": 0.0185,
+      "y": -0.0158,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Building Permit - None at 135 AVENUE, QUEENS",
+      "location": "135 AVENUE, QUEENS"
+    },
+    {
+      "x": 0.8094,
+      "y": -0.0914,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Hoodi, Mahadevapura",
+      "location": "Hoodi, Mahadevapura"
+    },
+    {
+      "x": 0.7403,
+      "y": -0.1364,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Street Light Not Working near Hemmigepura, RRNagar",
+      "location": "Hemmigepura, RRNagar"
+    },
+    {
+      "x": 0.0839,
+      "y": -0.0351,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Hydrant at 73 STREET, BROOKLYN",
+      "location": "73 STREET, BROOKLYN"
+    },
+    {
+      "x": 0.0193,
+      "y": 0.0083,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Dog at 115 ROAD, QUEENS",
+      "location": "115 ROAD, QUEENS"
+    },
+    {
+      "x": 0.933,
+      "y": -0.1852,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Hegganahalli, Dasarahalli",
+      "location": "Hegganahalli, Dasarahalli"
+    },
+    {
+      "x": 0.1436,
+      "y": -0.0255,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "REFRIGERATOR at WEST  144 STREET, MANHATTAN",
+      "location": "WEST  144 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.0114,
+      "y": -0.0096,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "PESTS at MELROSE AVENUE, BRONX",
+      "location": "MELROSE AVENUE, BRONX"
+    },
+    {
+      "x": 0.1544,
+      "y": 0.0775,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Sweeping not done near Rajarajeshwari Nagar, RRNagar",
+      "location": "Rajarajeshwari Nagar, RRNagar"
+    },
+    {
+      "x": 0.011,
+      "y": -0.01,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "No Access at 48 AVENUE, QUEENS",
+      "location": "48 AVENUE, QUEENS"
+    },
+    {
+      "x": 0.0182,
+      "y": -0.0191,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at KENT AVENUE, BROOKLYN",
+      "location": "KENT AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.0143,
+      "y": -0.0139,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "TOILET at ST MARKS AVENUE, BROOKLYN",
+      "location": "ST MARKS AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.0133,
+      "y": -0.0129,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Sidewalk at 50 AVENUE, QUEENS",
+      "location": "50 AVENUE, QUEENS"
+    },
+    {
+      "x": 0.0216,
+      "y": -0.0016,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Parking Permit Improper Use at 44 ROAD, QUEENS",
+      "location": "44 ROAD, QUEENS"
+    },
+    {
+      "x": 0.0154,
+      "y": -0.0147,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Trash at ATLANTIC AVENUE, BROOKLYN",
+      "location": "ATLANTIC AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.0866,
+      "y": 0.1638,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Dengue positive near Bellandur, Mahadevapura",
+      "location": "Bellandur, Mahadevapura"
+    },
+    {
+      "x": 0.0908,
+      "y": 0.3975,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Devasandra, Mahadevapura",
+      "location": "Devasandra, Mahadevapura"
+    },
+    {
+      "x": 0.1565,
+      "y": -0.0119,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Double Parked Blocking Traffic at EAST 57 STREET, MANHATTAN",
+      "location": "EAST 57 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.0835,
+      "y": 0.0593,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "footpath encroachment near Puttenahalli, Bommanahalli",
+      "location": "Puttenahalli, Bommanahalli"
+    },
+    {
+      "x": 0.0948,
+      "y": 0.3184,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Someshwara, Yelahanka",
+      "location": "Someshwara, Yelahanka"
+    },
+    {
+      "x": 0.9277,
+      "y": -0.1599,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Lingarajapuram, East",
+      "location": "Lingarajapuram, East"
+    },
+    {
+      "x": 0.8986,
+      "y": -0.1364,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Benniganahalli, East",
+      "location": "Benniganahalli, East"
+    },
+    {
+      "x": 0.7975,
+      "y": -0.0758,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Shanthi Nagar, East",
+      "location": "Shanthi Nagar, East"
+    },
+    {
+      "x": 0.0882,
+      "y": 0.3654,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Bagalagunte, Yelahanka",
+      "location": "Bagalagunte, Yelahanka"
+    },
+    {
+      "x": 0.8543,
+      "y": -0.1532,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Ullalu, RRNagar",
+      "location": "Ullalu, RRNagar"
+    },
+    {
+      "x": 0.1454,
+      "y": 0.0157,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Potholes near Herohalli, RRNagar",
+      "location": "Herohalli, RRNagar"
+    },
+    {
+      "x": 0.0793,
+      "y": -0.0376,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at COLUMBIA STREET, BROOKLYN",
+      "location": "COLUMBIA STREET, BROOKLYN"
+    },
+    {
+      "x": 0.58,
+      "y": -0.0507,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Street Light Not Working near Rajarajeshwari Nagar, RRNagar",
+      "location": "Rajarajeshwari Nagar, RRNagar"
+    },
+    {
+      "x": 0.0844,
+      "y": -0.0354,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Hydrant at PACIFIC STREET, BROOKLYN",
+      "location": "PACIFIC STREET, BROOKLYN"
+    },
+    {
+      "x": 0.0313,
+      "y": 0.026,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Road side drains near Shettyhalli, Dasarahalli",
+      "location": "Shettyhalli, Dasarahalli"
+    },
+    {
+      "x": 0.8838,
+      "y": -0.166,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Nagapura, West",
+      "location": "Nagapura, West"
+    },
+    {
+      "x": 0.0662,
+      "y": 0.018,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "obstructions Branches / Trees. near Jnanabharathi Ward, RRNagar",
+      "location": "Jnanabharathi Ward, RRNagar"
+    },
+    {
+      "x": 0.8376,
+      "y": -0.1191,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Gottigere, Bommanahalli",
+      "location": "Gottigere, Bommanahalli"
+    },
+    {
+      "x": 0.876,
+      "y": -0.1291,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Yelachenahalli, Bommanahalli",
+      "location": "Yelachenahalli, Bommanahalli"
+    },
+    {
+      "x": 0.5129,
+      "y": -0.0006,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Park Lights Not Working near Someshwara, Yelahanka",
+      "location": "Someshwara, Yelahanka"
+    },
+    {
+      "x": 0.0142,
+      "y": -0.0142,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Stop at JEFFERSON AVENUE, BROOKLYN",
+      "location": "JEFFERSON AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.8268,
+      "y": -0.0702,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Bellandur, Mahadevapura",
+      "location": "Bellandur, Mahadevapura"
+    },
+    {
+      "x": 0.0106,
+      "y": 0.0054,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Trees and Sidewalks Program at SMITH PLACE, STATEN ISLAND",
+      "location": "SMITH PLACE, STATEN ISLAND"
+    },
+    {
+      "x": 0.0144,
+      "y": 0.0122,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Removal Request at GOETHALS ROAD NORTH, STATEN ISLAND",
+      "location": "GOETHALS ROAD NORTH, STATEN ISLAND"
+    },
+    {
+      "x": 0.1436,
+      "y": -0.0264,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "MOLD at WEST  114 STREET, MANHATTAN",
+      "location": "WEST  114 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.1339,
+      "y": -0.0287,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Talking at WEST 107 STREET, MANHATTAN",
+      "location": "WEST 107 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.0099,
+      "y": -0.0085,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "COOKING GAS at CRESTON AVENUE, BRONX",
+      "location": "CRESTON AVENUE, BRONX"
+    },
+    {
+      "x": 0.1858,
+      "y": -0.0152,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "PESTS at EAST  187 STREET, BRONX",
+      "location": "EAST  187 STREET, BRONX"
+    },
+    {
+      "x": 0.1,
+      "y": -0.0125,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Banging/Pounding at EAST 99 STREET, MANHATTAN",
+      "location": "EAST 99 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.0141,
+      "y": -0.0121,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Banging/Pounding at HILLSIDE AVENUE, QUEENS",
+      "location": "HILLSIDE AVENUE, QUEENS"
+    },
+    {
+      "x": 0.9332,
+      "y": -0.1732,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near J.P.Park, RRNagar",
+      "location": "J.P.Park, RRNagar"
+    },
+    {
+      "x": 0.8924,
+      "y": -0.1424,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Radhakrishna Temple, East",
+      "location": "Radhakrishna Temple, East"
+    },
+    {
+      "x": 0.6004,
+      "y": -0.0285,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Ramamurthy Nagar, Mahadevapura",
+      "location": "Ramamurthy Nagar, Mahadevapura"
+    },
+    {
+      "x": 0.1786,
+      "y": 0.3165,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Burning of Garbage in Open Space near Shanthi Nagar, East",
+      "location": "Shanthi Nagar, East"
+    },
+    {
+      "x": 0.0117,
+      "y": -0.0078,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Banging/Pounding at SOUTHERN BOULEVARD, BRONX",
+      "location": "SOUTHERN BOULEVARD, BRONX"
+    },
+    {
+      "x": 0.0806,
+      "y": 0.1511,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Potholes near Bellandur, Mahadevapura",
+      "location": "Bellandur, Mahadevapura"
+    },
+    {
+      "x": 0.7403,
+      "y": -0.1364,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Street Light Not Working near Hemmigepura, RRNagar",
+      "location": "Hemmigepura, RRNagar"
+    },
+    {
+      "x": 0.0868,
+      "y": -0.0356,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at 90 STREET, QUEENS",
+      "location": "90 STREET, QUEENS"
+    },
+    {
+      "x": 0.9045,
+      "y": -0.1693,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Rayapuram, West",
+      "location": "Rayapuram, West"
+    },
+    {
+      "x": 0.1683,
+      "y": -0.0143,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "MOLD at EAST  131 STREET, MANHATTAN",
+      "location": "EAST  131 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.1555,
+      "y": -0.0581,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "FLOOR at FULTON STREET, BROOKLYN",
+      "location": "FULTON STREET, BROOKLYN"
+    },
+    {
+      "x": 0.0183,
+      "y": -0.0047,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Electronics/Phones at JOHN F KENNEDY AIRPORT, QUEENS",
+      "location": "JOHN F KENNEDY AIRPORT, QUEENS"
+    },
+    {
+      "x": 0.8043,
+      "y": -0.0996,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near HBR Layout, East",
+      "location": "HBR Layout, East"
+    },
+    {
+      "x": 0.2461,
+      "y": 0.8402,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Hanumantha Nagar, South",
+      "location": "Hanumantha Nagar, South"
+    },
+    {
+      "x": 0.2231,
+      "y": 0.9004,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Jayangar, South",
+      "location": "Jayangar, South"
+    },
+    {
+      "x": 0.0154,
+      "y": -0.007,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Chronic at MANHATTAN",
+      "location": "MANHATTAN"
+    },
+    {
+      "x": 0.018,
+      "y": -0.0112,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at ST NICHOLAS PLACE, MANHATTAN",
+      "location": "ST NICHOLAS PLACE, MANHATTAN"
+    },
+    {
+      "x": 0.0879,
+      "y": 0.0519,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Other Khata / ekhata issues near Shettyhalli, Dasarahalli",
+      "location": "Shettyhalli, Dasarahalli"
+    },
+    {
+      "x": 0.0245,
+      "y": 0.0456,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Animal birth control/neutering of stray dogs near Bellandur, Mahadevapura",
+      "location": "Bellandur, Mahadevapura"
+    },
+    {
+      "x": 0.7848,
+      "y": -0.0704,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near BTM Layout, South",
+      "location": "BTM Layout, South"
+    },
+    {
+      "x": 0.7116,
+      "y": -0.0836,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Gayathri Nagar, West",
+      "location": "Gayathri Nagar, West"
+    },
+    {
+      "x": 0.1013,
+      "y": -0.0124,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Banging/Pounding at EAST 25 STREET, MANHATTAN",
+      "location": "EAST 25 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.0937,
+      "y": 0.3812,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Byrasandra, South",
+      "location": "Byrasandra, South"
+    },
+    {
+      "x": 0.189,
+      "y": -0.0089,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Dog at EAST 143 STREET, BRONX",
+      "location": "EAST 143 STREET, BRONX"
+    },
+    {
+      "x": 0.0778,
+      "y": -0.0302,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "No Access at 117 STREET, QUEENS",
+      "location": "117 STREET, QUEENS"
+    },
+    {
+      "x": 0.0097,
+      "y": -0.0083,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Squirrel at LIEBIG AVENUE, BRONX",
+      "location": "LIEBIG AVENUE, BRONX"
+    },
+    {
+      "x": 0.0846,
+      "y": -0.0353,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Hydrant at ELTON STREET, BROOKLYN",
+      "location": "ELTON STREET, BROOKLYN"
+    },
+    {
+      "x": 0.8939,
+      "y": -0.1008,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Jayanagar East, South",
+      "location": "Jayanagar East, South"
+    },
+    {
+      "x": 0.9136,
+      "y": -0.1656,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Shettyhalli, Dasarahalli",
+      "location": "Shettyhalli, Dasarahalli"
+    },
+    {
+      "x": 0.8946,
+      "y": -0.1167,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Kadugodi, Mahadevapura",
+      "location": "Kadugodi, Mahadevapura"
+    },
+    {
+      "x": 0.9191,
+      "y": -0.137,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Kempapura Agrahara, South",
+      "location": "Kempapura Agrahara, South"
+    },
+    {
+      "x": 0.0169,
+      "y": -0.0021,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Pedestrian Signal at MANHATTAN",
+      "location": "MANHATTAN"
+    },
+    {
+      "x": 0.8669,
+      "y": -0.1391,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Konanakunte, Bommanahalli",
+      "location": "Konanakunte, Bommanahalli"
+    },
+    {
+      "x": 0.0914,
+      "y": -0.0198,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Banging/Pounding at WEST 133 STREET, MANHATTAN",
+      "location": "WEST 133 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.9266,
+      "y": -0.15,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Kadugondanahalli, East",
+      "location": "Kadugondanahalli, East"
+    },
+    {
+      "x": 0.8916,
+      "y": -0.1317,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Hosahalli, South",
+      "location": "Hosahalli, South"
+    },
+    {
+      "x": 0.1054,
+      "y": 0.3547,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near BTM Layout, South",
+      "location": "BTM Layout, South"
+    },
+    {
+      "x": 0.143,
+      "y": -0.0259,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "BASIN/SINK at WEST  132 STREET, MANHATTAN",
+      "location": "WEST  132 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.1534,
+      "y": -0.0214,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "With License Plate at EAST 63 STREET, BROOKLYN",
+      "location": "EAST 63 STREET, BROOKLYN"
+    },
+    {
+      "x": 0.1485,
+      "y": 0.3403,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near C.V.Raman Nagar, East",
+      "location": "C.V.Raman Nagar, East"
+    },
+    {
+      "x": 0.076,
+      "y": 0.0416,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Stoop Line Stand at EAST GUN HILL ROAD, BRONX",
+      "location": "EAST GUN HILL ROAD, BRONX"
+    },
+    {
+      "x": 0.0776,
+      "y": 0.0446,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Potholes near Rajamahal, West",
+      "location": "Rajamahal, West"
+    },
+    {
+      "x": 0.0418,
+      "y": 0.0289,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "footpath encroachment near K.R.Market, West",
+      "location": "K.R.Market, West"
+    },
+    {
+      "x": 0.2216,
+      "y": 0.8345,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Kumaraswamy Layout, South",
+      "location": "Kumaraswamy Layout, South"
+    },
+    {
+      "x": 0.0977,
+      "y": 0.3518,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Benniganahalli, East",
+      "location": "Benniganahalli, East"
+    },
+    {
+      "x": 0.0082,
+      "y": -0.004,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Dirty Water at SENECA AVENUE, STATEN ISLAND",
+      "location": "SENECA AVENUE, STATEN ISLAND"
+    },
+    {
+      "x": 0.0157,
+      "y": -0.0146,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Boiler - Defective/Inoperative/No Permit at LIBERTY AVENUE, BROOKLYN",
+      "location": "LIBERTY AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.8543,
+      "y": -0.1532,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Ullalu, RRNagar",
+      "location": "Ullalu, RRNagar"
+    },
+    {
+      "x": 0.2112,
+      "y": 0.8653,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Maruthi Mandira Ward, West",
+      "location": "Maruthi Mandira Ward, West"
+    },
+    {
+      "x": 0.7802,
+      "y": -0.0687,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Pulikeshi Nagar, East",
+      "location": "Pulikeshi Nagar, East"
+    },
+    {
+      "x": 0.0106,
+      "y": -0.0091,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "MOLD at SHERIDAN AVENUE, BRONX",
+      "location": "SHERIDAN AVENUE, BRONX"
+    },
+    {
+      "x": 0.0071,
+      "y": -0.006,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "For One Address at LAMOKA AVENUE, STATEN ISLAND",
+      "location": "LAMOKA AVENUE, STATEN ISLAND"
+    },
+    {
+      "x": 0.0334,
+      "y": 0.0205,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Debris Removal / Construction Material near Agrahara Dasarahalli, West",
+      "location": "Agrahara Dasarahalli, West"
+    },
+    {
+      "x": 0.0926,
+      "y": -0.0199,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Banging/Pounding at WEST 180 STREET, MANHATTAN",
+      "location": "WEST 180 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.03,
+      "y": 0.0562,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Stray dog related complaints near Bellandur, Mahadevapura",
+      "location": "Bellandur, Mahadevapura"
+    },
+    {
+      "x": 0.8803,
+      "y": -0.1256,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Ganeshmandira Ward, South",
+      "location": "Ganeshmandira Ward, South"
+    },
+    {
+      "x": 0.0183,
+      "y": -0.0112,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at BROADWAY, MANHATTAN",
+      "location": "BROADWAY, MANHATTAN"
+    },
+    {
+      "x": 0.0504,
+      "y": 0.0481,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Road side drains near Horamavu, Mahadevapura",
+      "location": "Horamavu, Mahadevapura"
+    },
+    {
+      "x": 0.0406,
+      "y": 0.0236,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Stray dog related complaints near Radhakrishna Temple, East",
+      "location": "Radhakrishna Temple, East"
+    },
+    {
+      "x": 0.0793,
+      "y": -0.0376,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at 40 STREET, BROOKLYN",
+      "location": "40 STREET, BROOKLYN"
+    },
+    {
+      "x": 0.8738,
+      "y": -0.1299,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Kavalbyrasandra, East",
+      "location": "Kavalbyrasandra, East"
+    },
+    {
+      "x": 0.8883,
+      "y": -0.1405,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Puttenahalli, Bommanahalli",
+      "location": "Puttenahalli, Bommanahalli"
+    },
+    {
+      "x": 0.903,
+      "y": -0.1191,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Marathalli, Mahadevapura",
+      "location": "Marathalli, Mahadevapura"
+    },
+    {
+      "x": 0.2192,
+      "y": 0.7254,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Ramamurthy Nagar, Mahadevapura",
+      "location": "Ramamurthy Nagar, Mahadevapura"
+    },
+    {
+      "x": 0.0977,
+      "y": 0.3518,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Benniganahalli, East",
+      "location": "Benniganahalli, East"
+    },
+    {
+      "x": 0.0085,
+      "y": -0.007,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Non-Chronic at HANOVER AVENUE, STATEN ISLAND",
+      "location": "HANOVER AVENUE, STATEN ISLAND"
+    },
+    {
+      "x": 0.1332,
+      "y": 0.0994,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Road cutting near Sampangiram Nagar, East",
+      "location": "Sampangiram Nagar, East"
+    },
+    {
+      "x": 0.0159,
+      "y": -0.0162,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at WARD AVENUE, BRONX",
+      "location": "WARD AVENUE, BRONX"
+    },
+    {
+      "x": 0.1395,
+      "y": 0.3243,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Shanthala Nagar, East",
+      "location": "Shanthala Nagar, East"
+    },
+    {
+      "x": 0.773,
+      "y": -0.1086,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Vidyaranyapura, Yelahanka",
+      "location": "Vidyaranyapura, Yelahanka"
+    },
+    {
+      "x": 0.1056,
+      "y": 0.3549,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Yelachenahalli, Bommanahalli",
+      "location": "Yelachenahalli, Bommanahalli"
+    },
+    {
+      "x": 0.7643,
+      "y": -0.1153,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Someshwara, Yelahanka",
+      "location": "Someshwara, Yelahanka"
+    },
+    {
+      "x": 0.0161,
+      "y": -0.0132,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Banging/Pounding at CONEY ISLAND AVENUE, BROOKLYN",
+      "location": "CONEY ISLAND AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.8543,
+      "y": -0.1532,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Ullalu, RRNagar",
+      "location": "Ullalu, RRNagar"
+    },
+    {
+      "x": 0.0848,
+      "y": 0.0813,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Road Infrastructure near Chikkalasandra, South",
+      "location": "Chikkalasandra, South"
+    },
+    {
+      "x": 0.1891,
+      "y": -0.0317,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Leak at WEST 162 STREET, BRONX",
+      "location": "WEST 162 STREET, BRONX"
+    },
+    {
+      "x": 0.212,
+      "y": 0.8242,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Vidyaranyapura, Yelahanka",
+      "location": "Vidyaranyapura, Yelahanka"
+    },
+    {
+      "x": 0.0157,
+      "y": -0.013,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "License Plate Obscured at MARATHON PARKWAY, QUEENS",
+      "location": "MARATHON PARKWAY, QUEENS"
+    },
+    {
+      "x": 0.7116,
+      "y": -0.0836,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Gayathri Nagar, West",
+      "location": "Gayathri Nagar, West"
+    },
+    {
+      "x": 0.8506,
+      "y": -0.1389,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Vasanthapura, Bommanahalli",
+      "location": "Vasanthapura, Bommanahalli"
+    },
+    {
+      "x": 0.773,
+      "y": -0.1086,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Vidyaranyapura, Yelahanka",
+      "location": "Vidyaranyapura, Yelahanka"
+    },
+    {
+      "x": 0.1383,
+      "y": 0.3632,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Hombegowda Nagar, South",
+      "location": "Hombegowda Nagar, South"
+    },
+    {
+      "x": 0.7469,
+      "y": -0.0322,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Vignana Nagar, Mahadevapura",
+      "location": "Vignana Nagar, Mahadevapura"
+    },
+    {
+      "x": 0.1005,
+      "y": 0.113,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "water leakage on road near Hoodi, Mahadevapura",
+      "location": "Hoodi, Mahadevapura"
+    },
+    {
+      "x": 0.1107,
+      "y": 0.0797,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Potholes near Dayananda Nagar, West",
+      "location": "Dayananda Nagar, West"
+    },
+    {
+      "x": 0.1024,
+      "y": -0.0228,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at WEST  238 STREET, BRONX",
+      "location": "WEST  238 STREET, BRONX"
+    },
+    {
+      "x": 0.7374,
+      "y": -0.0222,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Pattabhiram Nagar, South",
+      "location": "Pattabhiram Nagar, South"
+    },
+    {
+      "x": 0.1506,
+      "y": -0.0562,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "HEAVY FLOW at QUINCY STREET, BROOKLYN",
+      "location": "QUINCY STREET, BROOKLYN"
+    },
+    {
+      "x": 0.0125,
+      "y": -0.0087,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Fence - None/Inadequate at 3 AVENUE, MANHATTAN",
+      "location": "3 AVENUE, MANHATTAN"
+    },
+    {
+      "x": 0.0871,
+      "y": -0.0357,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at HAMPTON STREET, QUEENS",
+      "location": "HAMPTON STREET, QUEENS"
+    },
+    {
+      "x": 0.0945,
+      "y": -0.0386,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at HERKIMER STREET, BROOKLYN",
+      "location": "HERKIMER STREET, BROOKLYN"
+    },
+    {
+      "x": 0.2195,
+      "y": 0.8116,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Horamavu, Mahadevapura",
+      "location": "Horamavu, Mahadevapura"
+    },
+    {
+      "x": 0.0611,
+      "y": 0.0378,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Road cutting near Okalipuram, West",
+      "location": "Okalipuram, West"
+    },
+    {
+      "x": 0.2232,
+      "y": 0.8741,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Bilekahalli, Bommanahalli",
+      "location": "Bilekahalli, Bommanahalli"
+    },
+    {
+      "x": 0.9112,
+      "y": -0.1674,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Kengeri, RRNagar",
+      "location": "Kengeri, RRNagar"
+    },
+    {
+      "x": 0.01,
+      "y": -0.0084,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "CEILING at SAXON AVENUE, BRONX",
+      "location": "SAXON AVENUE, BRONX"
+    },
+    {
+      "x": 0.0124,
+      "y": -0.0112,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "APARTMENT ONLY at NOSTRAND AVENUE, BROOKLYN",
+      "location": "NOSTRAND AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.4515,
+      "y": -0.0704,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Requirement For New Street Lights near Hegganahalli, Dasarahalli",
+      "location": "Hegganahalli, Dasarahalli"
+    },
+    {
+      "x": 0.9307,
+      "y": -0.1659,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Jalahalli, RRNagar",
+      "location": "Jalahalli, RRNagar"
+    },
+    {
+      "x": 0.0097,
+      "y": -0.0077,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "APARTMENT ONLY at PERRY AVENUE, BRONX",
+      "location": "PERRY AVENUE, BRONX"
+    },
+    {
+      "x": 0.0102,
+      "y": -0.0088,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "WALL at SEDGWICK AVENUE, BRONX",
+      "location": "SEDGWICK AVENUE, BRONX"
+    },
+    {
+      "x": 0.1375,
+      "y": 0.326,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Burning of Garbage in Open Space near Arakere, Bommanahalli",
+      "location": "Arakere, Bommanahalli"
+    },
+    {
+      "x": 0.9136,
+      "y": -0.1656,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Shettyhalli, Dasarahalli",
+      "location": "Shettyhalli, Dasarahalli"
+    },
+    {
+      "x": 0.7846,
+      "y": -0.0403,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Hanumantha Nagar, South",
+      "location": "Hanumantha Nagar, South"
+    },
+    {
+      "x": 0.104,
+      "y": 0.08,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Potholes near Yelachenahalli, Bommanahalli",
+      "location": "Yelachenahalli, Bommanahalli"
+    },
+    {
+      "x": 0.01,
+      "y": -0.0084,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "For One Address at EDENWALD AVENUE, BRONX",
+      "location": "EDENWALD AVENUE, BRONX"
+    },
+    {
+      "x": 0.1233,
+      "y": -0.0378,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "No Water at ELLWOOD STREET, MANHATTAN",
+      "location": "ELLWOOD STREET, MANHATTAN"
+    },
+    {
+      "x": 0.1535,
+      "y": -0.0571,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "REFRIGERATOR at WINTHROP STREET, BROOKLYN",
+      "location": "WINTHROP STREET, BROOKLYN"
+    },
+    {
+      "x": 0.0148,
+      "y": -0.0058,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Driver Complaint - Passenger at BROADWAY, MANHATTAN",
+      "location": "BROADWAY, MANHATTAN"
+    },
+    {
+      "x": 0.9246,
+      "y": -0.1523,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Konena Agrahara, East",
+      "location": "Konena Agrahara, East"
+    },
+    {
+      "x": 0.1292,
+      "y": 0.0772,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Maintenance of SWD near Banaswadi, East",
+      "location": "Banaswadi, East"
+    },
+    {
+      "x": 0.1518,
+      "y": -0.0566,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "DOOR at QUINCY STREET, BROOKLYN",
+      "location": "QUINCY STREET, BROOKLYN"
+    },
+    {
+      "x": 0.0998,
+      "y": 0.3847,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Karisandra, South",
+      "location": "Karisandra, South"
+    },
+    {
+      "x": 0.342,
+      "y": 0.2253,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Public dustbins not cleaned near Kadugodi, Mahadevapura",
+      "location": "Kadugodi, Mahadevapura"
+    },
+    {
+      "x": 0.0812,
+      "y": 0.152,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Ekhata missing in online near Bellandur, Mahadevapura",
+      "location": "Bellandur, Mahadevapura"
+    },
+    {
+      "x": 0.0137,
+      "y": -0.0125,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Loud Television at TOWNSEND AVENUE, BRONX",
+      "location": "TOWNSEND AVENUE, BRONX"
+    },
+    {
+      "x": 0.0167,
+      "y": -0.0158,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Parking Permit Improper Use at SHERIDAN AVENUE, BROOKLYN",
+      "location": "SHERIDAN AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.1794,
+      "y": -0.0139,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Manufacturing Business/Plant at EAST TENTH STREET, MANHATTAN",
+      "location": "EAST TENTH STREET, MANHATTAN"
+    },
+    {
+      "x": 0.3901,
+      "y": -0.1233,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Street Light Out at CLOSE AVENUE, BRONX",
+      "location": "CLOSE AVENUE, BRONX"
+    },
+    {
+      "x": 0.0385,
+      "y": 0.032,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Stray dog related complaints near Gottigere, Bommanahalli",
+      "location": "Gottigere, Bommanahalli"
+    },
+    {
+      "x": 0.7848,
+      "y": -0.0704,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near BTM Layout, South",
+      "location": "BTM Layout, South"
+    },
+    {
+      "x": 0.7403,
+      "y": -0.1364,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Street Light Not Working near Hemmigepura, RRNagar",
+      "location": "Hemmigepura, RRNagar"
+    },
+    {
+      "x": 0.1073,
+      "y": 0.0807,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Road Infrastructure near Dayananda Nagar, West",
+      "location": "Dayananda Nagar, West"
+    },
+    {
+      "x": 0.1403,
+      "y": 0.0283,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Road Infrastructure near Kengeri, RRNagar",
+      "location": "Kengeri, RRNagar"
+    },
+    {
+      "x": 0.0496,
+      "y": 0.0051,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at VAN CORTLANDT AVENUE EAST, BRONX",
+      "location": "VAN CORTLANDT AVENUE EAST, BRONX"
+    },
+    {
+      "x": 0.0124,
+      "y": -0.0081,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "APARTMENT ONLY at RICHMOND TERRACE, STATEN ISLAND",
+      "location": "RICHMOND TERRACE, STATEN ISLAND"
+    },
+    {
+      "x": 0.1068,
+      "y": 0.3488,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Anjanapur, Bommanahalli",
+      "location": "Anjanapur, Bommanahalli"
+    },
+    {
+      "x": 0.1614,
+      "y": -0.0108,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Entire Tree Has Fallen Down at EAST 214 STREET, BRONX",
+      "location": "EAST 214 STREET, BRONX"
+    },
+    {
+      "x": 0.8769,
+      "y": -0.1149,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Dharmarayaswamy Temple Ward, South",
+      "location": "Dharmarayaswamy Temple Ward, South"
+    },
+    {
+      "x": 0.1161,
+      "y": 0.0821,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Sweeping not done near Byrasandra, South",
+      "location": "Byrasandra, South"
+    },
+    {
+      "x": 0.0929,
+      "y": -0.0337,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at BAXTER STREET, MANHATTAN",
+      "location": "BAXTER STREET, MANHATTAN"
+    },
+    {
+      "x": 0.8085,
+      "y": -0.0751,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Bharathi Nagar, East",
+      "location": "Bharathi Nagar, East"
+    },
+    {
+      "x": 0.0095,
+      "y": -0.0076,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "APARTMENT ONLY at 3 AVENUE, BRONX",
+      "location": "3 AVENUE, BRONX"
+    },
+    {
+      "x": 0.2231,
+      "y": 0.9004,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Jayangar, South",
+      "location": "Jayangar, South"
+    },
+    {
+      "x": 0.016,
+      "y": -0.0161,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at MARBLE HILL AVENUE, BRONX",
+      "location": "MARBLE HILL AVENUE, BRONX"
+    },
+    {
+      "x": 0.1122,
+      "y": 0.2838,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage nuisance while transporting near Someshwara, Yelahanka",
+      "location": "Someshwara, Yelahanka"
+    },
+    {
+      "x": 0.8671,
+      "y": -0.1573,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Sri Rammandira, West",
+      "location": "Sri Rammandira, West"
+    },
+    {
+      "x": 0.9029,
+      "y": -0.1525,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Kottigepalya, RRNagar",
+      "location": "Kottigepalya, RRNagar"
+    },
+    {
+      "x": 0.2145,
+      "y": 0.821,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Someshwara, Yelahanka",
+      "location": "Someshwara, Yelahanka"
+    },
+    {
+      "x": 0.1427,
+      "y": -0.0536,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "PESTS at NAMEOKE STREET, QUEENS",
+      "location": "NAMEOKE STREET, QUEENS"
+    },
+    {
+      "x": 0.102,
+      "y": 0.368,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Bilekahalli, Bommanahalli",
+      "location": "Bilekahalli, Bommanahalli"
+    },
+    {
+      "x": 0.2264,
+      "y": 0.8937,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Newthippasandra, East",
+      "location": "Newthippasandra, East"
+    },
+    {
+      "x": 0.9426,
+      "y": -0.1725,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Bagalagunte, Dasarahalli",
+      "location": "Bagalagunte, Dasarahalli"
+    },
+    {
+      "x": 0.0137,
+      "y": -0.0051,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Dog Off Leash at 1 AVENUE, MANHATTAN",
+      "location": "1 AVENUE, MANHATTAN"
+    },
+    {
+      "x": 0.1507,
+      "y": 0.1012,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Potholes near Sarvagna Nagar, East",
+      "location": "Sarvagna Nagar, East"
+    },
+    {
+      "x": 0.1174,
+      "y": 0.0787,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Others near Azad Nagar, West",
+      "location": "Azad Nagar, West"
+    },
+    {
+      "x": 0.7994,
+      "y": -0.1236,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Byatarayanapura, Yelahanka",
+      "location": "Byatarayanapura, Yelahanka"
+    },
+    {
+      "x": 0.0281,
+      "y": 0.0237,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Removal of dead/fallen trees near Sri Rammandira, West",
+      "location": "Sri Rammandira, West"
+    },
+    {
+      "x": 0.9051,
+      "y": -0.1381,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Madiwala, South",
+      "location": "Madiwala, South"
+    },
+    {
+      "x": 0.0082,
+      "y": -0.004,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Dirty Water at SENECA AVENUE, STATEN ISLAND",
+      "location": "SENECA AVENUE, STATEN ISLAND"
+    },
+    {
+      "x": 0.0224,
+      "y": 0.0178,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Debris Removal / Construction Material near Nagapura, West",
+      "location": "Nagapura, West"
+    },
+    {
+      "x": 0.1313,
+      "y": -0.0495,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Street Cleaning - ASP at BRITTON AVENUE, QUEENS",
+      "location": "BRITTON AVENUE, QUEENS"
+    },
+    {
+      "x": 0.0165,
+      "y": -0.012,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Waste Set Out Too Early or Too Late at WOODCREST AVENUE, BRONX",
+      "location": "WOODCREST AVENUE, BRONX"
+    },
+    {
+      "x": 0.0247,
+      "y": -0.0192,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "PESTS at EASTERN PARKWAY, BROOKLYN",
+      "location": "EASTERN PARKWAY, BROOKLYN"
+    },
+    {
+      "x": 0.1559,
+      "y": -0.0577,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Rat Sighting at 2 STREET, BROOKLYN",
+      "location": "2 STREET, BROOKLYN"
+    },
+    {
+      "x": 0.0403,
+      "y": 0.0369,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Stray dog related complaints near Horamavu, Mahadevapura",
+      "location": "Horamavu, Mahadevapura"
+    },
+    {
+      "x": 0.179,
+      "y": 0.0201,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Others near Ullalu, RRNagar",
+      "location": "Ullalu, RRNagar"
+    },
+    {
+      "x": 0.1063,
+      "y": 0.3373,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Gottigere, Bommanahalli",
+      "location": "Gottigere, Bommanahalli"
+    },
+    {
+      "x": 0.1531,
+      "y": 0.105,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Others near Newthippasandra, East",
+      "location": "Newthippasandra, East"
+    },
+    {
+      "x": 0.1306,
+      "y": 0.3589,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Giri Nagar, South",
+      "location": "Giri Nagar, South"
+    },
+    {
+      "x": 0.1393,
+      "y": -0.0497,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "In Public at 120 STREET, QUEENS",
+      "location": "120 STREET, QUEENS"
+    },
+    {
+      "x": 0.0131,
+      "y": -0.0114,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Hydrant at ST LAWRENCE AVENUE, BRONX",
+      "location": "ST LAWRENCE AVENUE, BRONX"
+    },
+    {
+      "x": 0.7469,
+      "y": -0.0322,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Vignana Nagar, Mahadevapura",
+      "location": "Vignana Nagar, Mahadevapura"
+    },
+    {
+      "x": 0.1339,
+      "y": -0.0287,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Talking at WEST 107 STREET, MANHATTAN",
+      "location": "WEST 107 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.0711,
+      "y": 0.034,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Public toilet(s) blockage near K.R.Market, West",
+      "location": "K.R.Market, West"
+    },
+    {
+      "x": 0.1397,
+      "y": -0.016,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Sidewalk at EAST 11 STREET, MANHATTAN",
+      "location": "EAST 11 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.0763,
+      "y": -0.0297,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "No Access at MURRAY STREET, QUEENS",
+      "location": "MURRAY STREET, QUEENS"
+    },
+    {
+      "x": 0.0237,
+      "y": -0.0063,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Double Parked Blocking Traffic at CABRINI BOULEVARD, MANHATTAN",
+      "location": "CABRINI BOULEVARD, MANHATTAN"
+    },
+    {
+      "x": 0.1358,
+      "y": -0.0535,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Commercial Overnight Parking at TROUTMAN STREET, BROOKLYN",
+      "location": "TROUTMAN STREET, BROOKLYN"
+    },
+    {
+      "x": 0.809,
+      "y": -0.1417,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Dodda Bidarkallu, RRNagar",
+      "location": "Dodda Bidarkallu, RRNagar"
+    },
+    {
+      "x": 0.0131,
+      "y": -0.0114,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Hydrant at WICKHAM AVENUE, BRONX",
+      "location": "WICKHAM AVENUE, BRONX"
+    },
+    {
+      "x": 0.1063,
+      "y": 0.3373,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Gottigere, Bommanahalli",
+      "location": "Gottigere, Bommanahalli"
+    },
+    {
+      "x": 0.0133,
+      "y": -0.0129,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Sidewalk at 50 AVENUE, QUEENS",
+      "location": "50 AVENUE, QUEENS"
+    },
+    {
+      "x": 0.0417,
+      "y": 0.0374,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Road side drains near Someshwara, Yelahanka",
+      "location": "Someshwara, Yelahanka"
+    },
+    {
+      "x": 0.58,
+      "y": -0.0507,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Street Light Not Working near Rajarajeshwari Nagar, RRNagar",
+      "location": "Rajarajeshwari Nagar, RRNagar"
+    },
+    {
+      "x": 0.2331,
+      "y": -0.0157,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Street Lights Switched On During Day Time near Dodda Bidarkallu, RRNagar",
+      "location": "Dodda Bidarkallu, RRNagar"
+    },
+    {
+      "x": 0.8543,
+      "y": -0.1532,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Ullalu, RRNagar",
+      "location": "Ullalu, RRNagar"
+    },
+    {
+      "x": 0.018,
+      "y": -0.0082,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Illegal Conversion Of Residential Building/Space at 54 AVENUE, QUEENS",
+      "location": "54 AVENUE, QUEENS"
+    },
+    {
+      "x": 0.9103,
+      "y": -0.1312,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near A.Narayanapura, Mahadevapura",
+      "location": "A.Narayanapura, Mahadevapura"
+    },
+    {
+      "x": 0.007,
+      "y": -0.0055,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "No Access at SEAVER AVENUE, STATEN ISLAND",
+      "location": "SEAVER AVENUE, STATEN ISLAND"
+    },
+    {
+      "x": 0.0605,
+      "y": 0.3855,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Babusab Palya, K.R. PURA",
+      "location": "Babusab Palya, K.R. PURA"
+    },
+    {
+      "x": 0.145,
+      "y": -0.0266,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "PESTS at WEST   78 STREET, MANHATTAN",
+      "location": "WEST   78 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.0955,
+      "y": 0.3991,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Doddanekkundi, Mahadevapura",
+      "location": "Doddanekkundi, Mahadevapura"
+    },
+    {
+      "x": 0.4054,
+      "y": 0.3038,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Garbage transfer not as per norms & area not kept clean near Hemmigepura, RRNagar",
+      "location": "Hemmigepura, RRNagar"
+    },
+    {
+      "x": 0.0735,
+      "y": 0.0322,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Potholes near Begur, Bommanahalli",
+      "location": "Begur, Bommanahalli"
+    },
+    {
+      "x": 0.1395,
+      "y": 0.3243,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Shanthala Nagar, East",
+      "location": "Shanthala Nagar, East"
+    },
+    {
+      "x": 0.0938,
+      "y": 0.0761,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Ekhata Other corrections near Horamavu, Mahadevapura",
+      "location": "Horamavu, Mahadevapura"
+    },
+    {
+      "x": 0.2289,
+      "y": 0.8005,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Subramanya Nagar, West",
+      "location": "Subramanya Nagar, West"
+    },
+    {
+      "x": 0.2481,
+      "y": 0.8087,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Sampangiram Nagar, East",
+      "location": "Sampangiram Nagar, East"
+    },
+    {
+      "x": 0.0127,
+      "y": -0.0117,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Alarm at PARSONS BOULEVARD, QUEENS",
+      "location": "PARSONS BOULEVARD, QUEENS"
+    },
+    {
+      "x": 0.0872,
+      "y": 0.1632,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Unable to Generate the receipt after property tax payment. near Bellandur, Mahadevapura",
+      "location": "Bellandur, Mahadevapura"
+    },
+    {
+      "x": 0.1225,
+      "y": -0.0484,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Egress - Doors Locked/Blocked/Improper/No Secondary Means at 45 STREET, BROOKLYN",
+      "location": "45 STREET, BROOKLYN"
+    },
+    {
+      "x": 0.7411,
+      "y": -0.0956,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Thanisandra, Yelahanka",
+      "location": "Thanisandra, Yelahanka"
+    },
+    {
+      "x": 0.137,
+      "y": -0.0509,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "REFRIGERATOR at 39 STREET, QUEENS",
+      "location": "39 STREET, QUEENS"
+    },
+    {
+      "x": 0.0117,
+      "y": -0.0087,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Elevator - Single Device On Property/No Alternate Service at METROPOLITAN AVENUE, BRONX",
+      "location": "METROPOLITAN AVENUE, BRONX"
+    },
+    {
+      "x": 0.1415,
+      "y": 0.105,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Sweeping not done near Ramamurthy Nagar, Mahadevapura",
+      "location": "Ramamurthy Nagar, Mahadevapura"
+    },
+    {
+      "x": 0.0401,
+      "y": 0.0368,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Road side drains near Byatarayanapura, Yelahanka",
+      "location": "Byatarayanapura, Yelahanka"
+    },
+    {
+      "x": 0.0161,
+      "y": 0.0094,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Tortured at MIDDLETOWN ROAD, BRONX",
+      "location": "MIDDLETOWN ROAD, BRONX"
+    },
+    {
+      "x": 0.0832,
+      "y": -0.0335,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Banging/Pounding at PRESIDENT STREET, BROOKLYN",
+      "location": "PRESIDENT STREET, BROOKLYN"
+    },
+    {
+      "x": 0.0717,
+      "y": 0.0893,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "obstructions Branches / Trees. near Pattabhiram Nagar, South",
+      "location": "Pattabhiram Nagar, South"
+    },
+    {
+      "x": 0.0184,
+      "y": -0.0193,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at FLATBUSH AVENUE, BROOKLYN",
+      "location": "FLATBUSH AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.8994,
+      "y": -0.1364,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Chikkalasandra, South",
+      "location": "Chikkalasandra, South"
+    },
+    {
+      "x": 0.051,
+      "y": 0.0611,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Stray cattle related complaints near K.R.Puram, Mahadevapura",
+      "location": "K.R.Puram, Mahadevapura"
+    },
+    {
+      "x": 0.933,
+      "y": -0.1852,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Hegganahalli, Dasarahalli",
+      "location": "Hegganahalli, Dasarahalli"
+    },
+    {
+      "x": 0.58,
+      "y": -0.0507,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Street Light Not Working near Rajarajeshwari Nagar, RRNagar",
+      "location": "Rajarajeshwari Nagar, RRNagar"
+    },
+    {
+      "x": 0.125,
+      "y": 0.1864,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Garbage dumping in vacant sites near Jnanabharathi Ward, RRNagar",
+      "location": "Jnanabharathi Ward, RRNagar"
+    },
+    {
+      "x": 0.0159,
+      "y": -0.0082,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "DOOR at FREDERICK DOUGLASS BOULEVARD, MANHATTAN",
+      "location": "FREDERICK DOUGLASS BOULEVARD, MANHATTAN"
+    },
+    {
+      "x": 0.0766,
+      "y": -0.0298,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "No Access at 138 STREET, QUEENS",
+      "location": "138 STREET, QUEENS"
+    },
+    {
+      "x": 0.0961,
+      "y": 0.069,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "DAMP SPOT at PARK LANE SOUTH, QUEENS",
+      "location": "PARK LANE SOUTH, QUEENS"
+    },
+    {
+      "x": 0.0363,
+      "y": 0.0259,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Debris Removal / Construction Material near Anjanapur, Bommanahalli",
+      "location": "Anjanapur, Bommanahalli"
+    },
+    {
+      "x": 0.024,
+      "y": 0.0248,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "obstructions Branches / Trees. near Bagalagunte, Dasarahalli",
+      "location": "Bagalagunte, Dasarahalli"
+    },
+    {
+      "x": 0.107,
+      "y": 0.0449,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Other Khata / ekhata issues near Uttarahalli, Bommanahalli",
+      "location": "Uttarahalli, Bommanahalli"
+    },
+    {
+      "x": 0.8541,
+      "y": -0.1317,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Arakere, Bommanahalli",
+      "location": "Arakere, Bommanahalli"
+    },
+    {
+      "x": 0.7994,
+      "y": -0.1236,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Byatarayanapura, Yelahanka",
+      "location": "Byatarayanapura, Yelahanka"
+    },
+    {
+      "x": 0.104,
+      "y": 0.0375,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Dengue positive near Mahalakshmipuram, West",
+      "location": "Mahalakshmipuram, West"
+    },
+    {
+      "x": 0.0124,
+      "y": -0.0096,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Banging/Pounding at TELLER AVENUE, BRONX",
+      "location": "TELLER AVENUE, BRONX"
+    },
+    {
+      "x": 0.0823,
+      "y": 0.3478,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Rajamahal, West",
+      "location": "Rajamahal, West"
+    },
+    {
+      "x": 0.1889,
+      "y": 0.0419,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "shifting of the street dogs to other places near Horamavu, Mahadevapura",
+      "location": "Horamavu, Mahadevapura"
+    },
+    {
+      "x": 0.106,
+      "y": 0.1206,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "UnAuthorised Constructions near Hoodi, Mahadevapura",
+      "location": "Hoodi, Mahadevapura"
+    },
+    {
+      "x": 0.2054,
+      "y": -0.0131,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Elevator - Multiple Devices On Property at EAST  188 STREET, BRONX",
+      "location": "EAST  188 STREET, BRONX"
+    },
+    {
+      "x": 0.0148,
+      "y": -0.0028,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "No Access at ALBEMARLE ROAD, BROOKLYN",
+      "location": "ALBEMARLE ROAD, BROOKLYN"
+    },
+    {
+      "x": 0.1229,
+      "y": 0.0924,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "footpath encroachment near Shanthala Nagar, East",
+      "location": "Shanthala Nagar, East"
+    },
+    {
+      "x": 0.7827,
+      "y": -0.0668,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Jeevanbhima Nagar, East",
+      "location": "Jeevanbhima Nagar, East"
+    },
+    {
+      "x": 0.8008,
+      "y": -0.0781,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Jayachamarajendra Nagar, East",
+      "location": "Jayachamarajendra Nagar, East"
+    },
+    {
+      "x": 0.0497,
+      "y": 0.047,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "obstructions Branches / Trees. near Horamavu, Mahadevapura",
+      "location": "Horamavu, Mahadevapura"
+    },
+    {
+      "x": 0.8035,
+      "y": -0.0713,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Kushal Nagar, East",
+      "location": "Kushal Nagar, East"
+    },
+    {
+      "x": 0.8939,
+      "y": -0.1008,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Jayanagar East, South",
+      "location": "Jayanagar East, South"
+    },
+    {
+      "x": 0.0194,
+      "y": 0.0042,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Removal Request at BARUCH DRIVE, MANHATTAN",
+      "location": "BARUCH DRIVE, MANHATTAN"
+    },
+    {
+      "x": 0.0169,
+      "y": -0.0021,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Pedestrian Signal at MANHATTAN",
+      "location": "MANHATTAN"
+    },
+    {
+      "x": 0.1165,
+      "y": 0.3992,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Burning of Garbage in Open Space near Hagadooru, Mahadevapura",
+      "location": "Hagadooru, Mahadevapura"
+    },
+    {
+      "x": 0.1053,
+      "y": 0.385,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near K.R.Puram, Mahadevapura",
+      "location": "K.R.Puram, Mahadevapura"
+    },
+    {
+      "x": 0.1387,
+      "y": -0.0269,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "License Plate Obscured at WEST 161 STREET, MANHATTAN",
+      "location": "WEST 161 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.1747,
+      "y": -0.0235,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Construction at WEST 237 STREET, BRONX",
+      "location": "WEST 237 STREET, BRONX"
+    },
+    {
+      "x": 0.0161,
+      "y": -0.0151,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Sign/Awning/Marquee - Illegal/No Permit at BEDFORD AVENUE, BROOKLYN",
+      "location": "BEDFORD AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.0197,
+      "y": -0.0141,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at EASTERN PARKWAY, BROOKLYN",
+      "location": "EASTERN PARKWAY, BROOKLYN"
+    },
+    {
+      "x": 0.8986,
+      "y": -0.1364,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Benniganahalli, East",
+      "location": "Benniganahalli, East"
+    },
+    {
+      "x": 0.0164,
+      "y": -0.0076,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Entire Tree Has Fallen Down at NELSON AVENUE, BRONX",
+      "location": "NELSON AVENUE, BRONX"
+    },
+    {
+      "x": 0.0153,
+      "y": -0.0145,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Sidewalk at MESEROLE AVENUE, BROOKLYN",
+      "location": "MESEROLE AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.1107,
+      "y": -0.014,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at EAST  173 STREET, BRONX",
+      "location": "EAST  173 STREET, BRONX"
+    },
+    {
+      "x": 0.0153,
+      "y": -0.0143,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Partial Access at BUSHWICK AVENUE, BROOKLYN",
+      "location": "BUSHWICK AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.076,
+      "y": 0.0787,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Road side drains near Ramamurthy Nagar, Mahadevapura",
+      "location": "Ramamurthy Nagar, Mahadevapura"
+    },
+    {
+      "x": 0.2271,
+      "y": 0.8903,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Basavanapura, Mahadevapura",
+      "location": "Basavanapura, Mahadevapura"
+    },
+    {
+      "x": 0.8094,
+      "y": -0.0914,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Hoodi, Mahadevapura",
+      "location": "Hoodi, Mahadevapura"
+    },
+    {
+      "x": 0.0346,
+      "y": 0.1775,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "GARBAGE/RECYCLING STORAGE at RYER AVENUE, BRONX",
+      "location": "RYER AVENUE, BRONX"
+    },
+    {
+      "x": 0.8844,
+      "y": -0.1447,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Hongasandra, Bommanahalli",
+      "location": "Hongasandra, Bommanahalli"
+    },
+    {
+      "x": 0.0721,
+      "y": 0.0839,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "obstructions Branches / Trees. near Shakambari Nagar, South",
+      "location": "Shakambari Nagar, South"
+    },
+    {
+      "x": 0.0171,
+      "y": -0.0163,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at AUDUBON AVENUE, MANHATTAN",
+      "location": "AUDUBON AVENUE, MANHATTAN"
+    },
+    {
+      "x": 0.016,
+      "y": -0.0151,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Hydrant at VANDALIA AVENUE, BROOKLYN",
+      "location": "VANDALIA AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.1309,
+      "y": 0.0634,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Air/Noise pollution near Hongasandra, Bommanahalli",
+      "location": "Hongasandra, Bommanahalli"
+    },
+    {
+      "x": 0.016,
+      "y": -0.0149,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Sidewalk at CLASSON AVENUE, BROOKLYN",
+      "location": "CLASSON AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.1323,
+      "y": 0.1645,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Gym/Children Play equipment in the parks near Giri Nagar, South",
+      "location": "Giri Nagar, South"
+    },
+    {
+      "x": 0.0128,
+      "y": -0.0098,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Banging/Pounding at SAMPSON AVENUE, BRONX",
+      "location": "SAMPSON AVENUE, BRONX"
+    },
+    {
+      "x": 0.7403,
+      "y": -0.1364,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Street Light Not Working near Hemmigepura, RRNagar",
+      "location": "Hemmigepura, RRNagar"
+    },
+    {
+      "x": 0.9046,
+      "y": -0.1346,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Karisandra, South",
+      "location": "Karisandra, South"
+    },
+    {
+      "x": 0.1389,
+      "y": -0.018,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Removal Request at WEST 139 STREET, MANHATTAN",
+      "location": "WEST 139 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.0268,
+      "y": -0.0108,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Entire Tree Has Fallen Down at ELDERT LANE, BROOKLYN",
+      "location": "ELDERT LANE, BROOKLYN"
+    },
+    {
+      "x": 0.773,
+      "y": -0.1086,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Vidyaranyapura, Yelahanka",
+      "location": "Vidyaranyapura, Yelahanka"
+    },
+    {
+      "x": 0.1134,
+      "y": -0.0154,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at EAST  111 STREET, MANHATTAN",
+      "location": "EAST  111 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.018,
+      "y": -0.0112,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at ST NICHOLAS PLACE, MANHATTAN",
+      "location": "ST NICHOLAS PLACE, MANHATTAN"
+    },
+    {
+      "x": 0.0964,
+      "y": -0.0181,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at EAST 139 STREET, BRONX",
+      "location": "EAST 139 STREET, BRONX"
+    },
+    {
+      "x": 0.1741,
+      "y": 0.3843,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Burning of Garbage in Open Space near J.P.Nagar, South",
+      "location": "J.P.Nagar, South"
+    },
+    {
+      "x": 0.8738,
+      "y": -0.1299,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Kavalbyrasandra, East",
+      "location": "Kavalbyrasandra, East"
+    },
+    {
+      "x": 0.0876,
+      "y": 0.1674,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Maintenance of SWD near Bellandur, Mahadevapura",
+      "location": "Bellandur, Mahadevapura"
+    },
+    {
+      "x": 0.0729,
+      "y": 0.1191,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Road cutting near Varthur, Mahadevapura",
+      "location": "Varthur, Mahadevapura"
+    },
+    {
+      "x": 0.2179,
+      "y": -0.0154,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Street Lights Switched On During Day Time near Subedarapalya, West",
+      "location": "Subedarapalya, West"
+    },
+    {
+      "x": 0.0836,
+      "y": 0.0439,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Potholes near Sri Rammandira, West",
+      "location": "Sri Rammandira, West"
+    },
+    {
+      "x": 0.0156,
+      "y": -0.0152,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at GRAND CONCOURSE, BRONX",
+      "location": "GRAND CONCOURSE, BRONX"
+    },
+    {
+      "x": 0.1292,
+      "y": 0.1448,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Dead animal(s) near Shakambari Nagar, South",
+      "location": "Shakambari Nagar, South"
+    },
+    {
+      "x": 0.0762,
+      "y": 0.3449,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Cottonpet, West",
+      "location": "Cottonpet, West"
+    },
+    {
+      "x": 0.9334,
+      "y": -0.1773,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Chokkasandra, Dasarahalli",
+      "location": "Chokkasandra, Dasarahalli"
+    },
+    {
+      "x": 0.0114,
+      "y": -0.0095,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "PESTS at MORRIS AVENUE, BRONX",
+      "location": "MORRIS AVENUE, BRONX"
+    },
+    {
+      "x": 0.0582,
+      "y": 0.0451,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Stray/Rabid dog bite near Byatarayanapura, Yelahanka",
+      "location": "Byatarayanapura, Yelahanka"
+    },
+    {
+      "x": 0.8465,
+      "y": -0.1265,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Nandini Layout, West",
+      "location": "Nandini Layout, West"
+    },
+    {
+      "x": 0.2445,
+      "y": 0.7727,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Hemmigepura, RRNagar",
+      "location": "Hemmigepura, RRNagar"
+    },
+    {
+      "x": 0.2214,
+      "y": 0.9048,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Yadiyuru, South",
+      "location": "Yadiyuru, South"
+    },
+    {
+      "x": 0.0245,
+      "y": 0.0378,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Stray dog related complaints near Devasandra, Mahadevapura",
+      "location": "Devasandra, Mahadevapura"
+    },
+    {
+      "x": 0.0149,
+      "y": -0.0148,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "WALL at WASHINGTON AVENUE, BROOKLYN",
+      "location": "WASHINGTON AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.1458,
+      "y": -0.025,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Odor/Taste at WEST 153 STREET, MANHATTAN",
+      "location": "WEST 153 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.0162,
+      "y": -0.0157,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Crosswalk at EMMONS AVENUE, BROOKLYN",
+      "location": "EMMONS AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.072,
+      "y": -0.0297,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Banging/Pounding at 83 STREET, BROOKLYN",
+      "location": "83 STREET, BROOKLYN"
+    },
+    {
+      "x": 0.2233,
+      "y": 0.8898,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Manorayanapalya, East",
+      "location": "Manorayanapalya, East"
+    },
+    {
+      "x": 0.0095,
+      "y": -0.0077,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "APARTMENT ONLY at EVERGREEN AVENUE, BRONX",
+      "location": "EVERGREEN AVENUE, BRONX"
+    },
+    {
+      "x": 0.9099,
+      "y": -0.1375,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Adugodi, South",
+      "location": "Adugodi, South"
+    },
+    {
+      "x": 0.887,
+      "y": -0.1322,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Sunkenahalli, South",
+      "location": "Sunkenahalli, South"
+    },
+    {
+      "x": 0.016,
+      "y": -0.015,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Trash at 16 AVENUE, BROOKLYN",
+      "location": "16 AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.6638,
+      "y": -0.1173,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Street Light Not Working near Jnanabharathi Ward, RRNagar",
+      "location": "Jnanabharathi Ward, RRNagar"
+    },
+    {
+      "x": 0.0213,
+      "y": -0.0167,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Supermarket or Grocery Store at BAY PARKWAY, BROOKLYN",
+      "location": "BAY PARKWAY, BROOKLYN"
+    },
+    {
+      "x": 0.1172,
+      "y": -0.0443,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "No Certificate Of Occupancy/Illegal/Contrary To CO at 127 STREET, QUEENS",
+      "location": "127 STREET, QUEENS"
+    },
+    {
+      "x": 0.0072,
+      "y": -0.0052,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Posted Parking Sign Violation at RICHMD TERRACE, STATEN ISLAND",
+      "location": "RICHMD TERRACE, STATEN ISLAND"
+    },
+    {
+      "x": 0.0191,
+      "y": -0.0116,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at RIVERSIDE DRIVE, MANHATTAN",
+      "location": "RIVERSIDE DRIVE, MANHATTAN"
+    },
+    {
+      "x": 0.022,
+      "y": -0.0123,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at CENTRAL PARK NORTH, MANHATTAN",
+      "location": "CENTRAL PARK NORTH, MANHATTAN"
+    },
+    {
+      "x": 0.1286,
+      "y": 0.015,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Footpath near Jnanabharathi Ward, RRNagar",
+      "location": "Jnanabharathi Ward, RRNagar"
+    },
+    {
+      "x": 0.102,
+      "y": -0.0167,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Banging/Pounding at EAST 13 STREET, BROOKLYN",
+      "location": "EAST 13 STREET, BROOKLYN"
+    },
+    {
+      "x": 0.1197,
+      "y": 0.0589,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Sweeping not done near Hebbal, East",
+      "location": "Hebbal, East"
+    },
+    {
+      "x": 0.9211,
+      "y": -0.1599,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Hebbal, East",
+      "location": "Hebbal, East"
+    },
+    {
+      "x": 0.809,
+      "y": -0.1417,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Dodda Bidarkallu, RRNagar",
+      "location": "Dodda Bidarkallu, RRNagar"
+    },
+    {
+      "x": 0.9029,
+      "y": -0.1525,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Kottigepalya, RRNagar",
+      "location": "Kottigepalya, RRNagar"
+    },
+    {
+      "x": 0.7848,
+      "y": -0.0704,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near BTM Layout, South",
+      "location": "BTM Layout, South"
+    },
+    {
+      "x": 0.1126,
+      "y": 0.045,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Without permission digging of road near Uttarahalli, Bommanahalli",
+      "location": "Uttarahalli, Bommanahalli"
+    },
+    {
+      "x": 0.1487,
+      "y": 0.3339,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Pulikeshi Nagar, East",
+      "location": "Pulikeshi Nagar, East"
+    },
+    {
+      "x": 0.1221,
+      "y": 0.1394,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Others near Sudduguntepalya, South",
+      "location": "Sudduguntepalya, South"
+    },
+    {
+      "x": 0.0993,
+      "y": 0.3712,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near S.K.Garden, East",
+      "location": "S.K.Garden, East"
+    },
+    {
+      "x": 0.149,
+      "y": 0.3465,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Muneshwara Nagar, East",
+      "location": "Muneshwara Nagar, East"
+    },
+    {
+      "x": 0.3435,
+      "y": -0.1118,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Working Contrary To Stop Work Order at STRYKER STREET, BROOKLYN",
+      "location": "STRYKER STREET, BROOKLYN"
+    },
+    {
+      "x": 0.1249,
+      "y": 0.1493,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Potholes near Pattabhiram Nagar, South",
+      "location": "Pattabhiram Nagar, South"
+    },
+    {
+      "x": 0.769,
+      "y": -0.0924,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Azad Nagar, West",
+      "location": "Azad Nagar, West"
+    },
+    {
+      "x": 0.1151,
+      "y": 0.1399,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Road Infrastructure near Vignana Nagar, Mahadevapura",
+      "location": "Vignana Nagar, Mahadevapura"
+    },
+    {
+      "x": 0.0253,
+      "y": 0.0287,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Animal birth control/neutering of stray dogs near Basavanapura, Mahadevapura",
+      "location": "Basavanapura, Mahadevapura"
+    },
+    {
+      "x": 0.1868,
+      "y": -0.0139,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "REFRIGERATOR at EAST  187 STREET, BRONX",
+      "location": "EAST  187 STREET, BRONX"
+    },
+    {
+      "x": 0.0299,
+      "y": 0.0423,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Debris Removal / Construction Material near Kadugodi, Mahadevapura",
+      "location": "Kadugodi, Mahadevapura"
+    },
+    {
+      "x": 0.0881,
+      "y": -0.036,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at 44 STREET, QUEENS",
+      "location": "44 STREET, QUEENS"
+    },
+    {
+      "x": 0.2232,
+      "y": 0.8741,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Bilekahalli, Bommanahalli",
+      "location": "Bilekahalli, Bommanahalli"
+    },
+    {
+      "x": 0.1328,
+      "y": -0.0247,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "NO LIGHTING at WEST  176 STREET, MANHATTAN",
+      "location": "WEST  176 STREET, MANHATTAN"
+    },
+    {
+      "x": 0.0964,
+      "y": -0.0158,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Banging/Pounding at EAST 21 STREET, BROOKLYN",
+      "location": "EAST 21 STREET, BROOKLYN"
+    },
+    {
+      "x": 0.0111,
+      "y": -0.0097,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Posted Parking Sign Violation at NORMAN AVENUE, BROOKLYN",
+      "location": "NORMAN AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.0983,
+      "y": -0.0268,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Hydrant at WEST 3 STREET, BROOKLYN",
+      "location": "WEST 3 STREET, BROOKLYN"
+    },
+    {
+      "x": 0.026,
+      "y": -0.0193,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Non-Chronic at BROOKLYN",
+      "location": "BROOKLYN"
+    },
+    {
+      "x": 0.0903,
+      "y": 0.1312,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "UnAuthorised Constructions near HAL Airport, Mahadevapura",
+      "location": "HAL Airport, Mahadevapura"
+    },
+    {
+      "x": 0.0141,
+      "y": -0.0135,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Hydrant at 23 AVENUE, QUEENS",
+      "location": "23 AVENUE, QUEENS"
+    },
+    {
+      "x": 0.0917,
+      "y": -0.0301,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at WEST 5 STREET, BROOKLYN",
+      "location": "WEST 5 STREET, BROOKLYN"
+    },
+    {
+      "x": 0.0139,
+      "y": -0.0121,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Hydrant at 63 DRIVE, QUEENS",
+      "location": "63 DRIVE, QUEENS"
+    },
+    {
+      "x": 0.077,
+      "y": 0.0588,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "footpath encroachment near Subhash Nagar, West",
+      "location": "Subhash Nagar, West"
+    },
+    {
+      "x": 0.7403,
+      "y": -0.1364,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Street Light Not Working near Hemmigepura, RRNagar",
+      "location": "Hemmigepura, RRNagar"
+    },
+    {
+      "x": 0.2262,
+      "y": 0.8741,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Jaraganahalli, Bommanahalli",
+      "location": "Jaraganahalli, Bommanahalli"
+    },
+    {
+      "x": 0.809,
+      "y": -0.1417,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Dodda Bidarkallu, RRNagar",
+      "location": "Dodda Bidarkallu, RRNagar"
+    },
+    {
+      "x": 0.2048,
+      "y": 0.9098,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Avalahalli, Malleshwaram",
+      "location": "Avalahalli, Malleshwaram"
+    },
+    {
+      "x": 0.0159,
+      "y": -0.0042,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Construction at SEAGIRT BOULEVARD, QUEENS",
+      "location": "SEAGIRT BOULEVARD, QUEENS"
+    },
+    {
+      "x": 0.8882,
+      "y": -0.1464,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Anjanapur, Bommanahalli",
+      "location": "Anjanapur, Bommanahalli"
+    },
+    {
+      "x": 0.7116,
+      "y": -0.0836,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Gayathri Nagar, West",
+      "location": "Gayathri Nagar, West"
+    },
+    {
+      "x": 0.0852,
+      "y": 0.053,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Unhygienic premises in Hotel etc near Malleshwaram, West",
+      "location": "Malleshwaram, West"
+    },
+    {
+      "x": 0.0806,
+      "y": 0.1511,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Potholes near Bellandur, Mahadevapura",
+      "location": "Bellandur, Mahadevapura"
+    },
+    {
+      "x": 0.0877,
+      "y": 0.1443,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "UnAuthorised Constructions near Varthur, Mahadevapura",
+      "location": "Varthur, Mahadevapura"
+    },
+    {
+      "x": 0.1181,
+      "y": 0.4183,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Burning of Garbage in Open Space near Binnipet, West",
+      "location": "Binnipet, West"
+    },
+    {
+      "x": 0.129,
+      "y": 0.1372,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Increase in mosquito density near J.P.Nagar, South",
+      "location": "J.P.Nagar, South"
+    },
+    {
+      "x": 0.069,
+      "y": 0.108,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Increase in mosquito density near Varthur, Mahadevapura",
+      "location": "Varthur, Mahadevapura"
+    },
+    {
+      "x": 0.3001,
+      "y": 0.0784,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Animal Rescue - Not well - Requires attention near Herohalli, RRNagar",
+      "location": "Herohalli, RRNagar"
+    },
+    {
+      "x": 0.2268,
+      "y": 0.8674,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Yelachenahalli, Bommanahalli",
+      "location": "Yelachenahalli, Bommanahalli"
+    },
+    {
+      "x": 0.7994,
+      "y": -0.1236,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Byatarayanapura, Yelahanka",
+      "location": "Byatarayanapura, Yelahanka"
+    },
+    {
+      "x": 0.2274,
+      "y": 0.8906,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Domlur, East",
+      "location": "Domlur, East"
+    },
+    {
+      "x": 0.921,
+      "y": -0.1572,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Nagavara, East",
+      "location": "Nagavara, East"
+    },
+    {
+      "x": 0.1188,
+      "y": 0.1124,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Flex and banners near Gali Anjaneya Swamy Temple Ward, South",
+      "location": "Gali Anjaneya Swamy Temple Ward, South"
+    },
+    {
+      "x": 0.0101,
+      "y": -0.0088,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "WALL at GERARD AVENUE, BRONX",
+      "location": "GERARD AVENUE, BRONX"
+    },
+    {
+      "x": 0.1343,
+      "y": -0.0472,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Double Parked Blocking Traffic at 108 STREET, QUEENS",
+      "location": "108 STREET, QUEENS"
+    },
+    {
+      "x": 0.921,
+      "y": -0.138,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Manorayanapalya, East",
+      "location": "Manorayanapalya, East"
+    },
+    {
+      "x": 0.8506,
+      "y": -0.1389,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Vasanthapura, Bommanahalli",
+      "location": "Vasanthapura, Bommanahalli"
+    },
+    {
+      "x": 0.0187,
+      "y": -0.0152,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at 64 AVENUE, QUEENS",
+      "location": "64 AVENUE, QUEENS"
+    },
+    {
+      "x": 0.2309,
+      "y": 0.8621,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Konanakunte, Bommanahalli",
+      "location": "Konanakunte, Bommanahalli"
+    },
+    {
+      "x": 0.8813,
+      "y": -0.1666,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Mahalakshmipuram, West",
+      "location": "Mahalakshmipuram, West"
+    },
+    {
+      "x": 0.9246,
+      "y": -0.1523,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Konena Agrahara, East",
+      "location": "Konena Agrahara, East"
+    },
+    {
+      "x": 0.8465,
+      "y": -0.1265,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Nandini Layout, West",
+      "location": "Nandini Layout, West"
+    },
+    {
+      "x": 0.0098,
+      "y": -0.0083,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "SLOW LEAK at CRUGER AVENUE, BRONX",
+      "location": "CRUGER AVENUE, BRONX"
+    },
+    {
+      "x": 0.0308,
+      "y": 0.0168,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Posted Parking Sign Violation at VILLAGE ROAD SOUTH, BROOKLYN",
+      "location": "VILLAGE ROAD SOUTH, BROOKLYN"
+    },
+    {
+      "x": 0.0715,
+      "y": 0.0678,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Potholes near Jakkur, Yelahanka",
+      "location": "Jakkur, Yelahanka"
+    },
+    {
+      "x": 0.0821,
+      "y": 0.0908,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Issues related Snakes/Birds/Monkeys near Siddapura, South",
+      "location": "Siddapura, South"
+    },
+    {
+      "x": 0.1476,
+      "y": 0.324,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Burning of Garbage in Open Space near Vasanthapura, Bommanahalli",
+      "location": "Vasanthapura, Bommanahalli"
+    },
+    {
+      "x": 0.1337,
+      "y": 0.0684,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Mutton/Chicken/fish stall Unhygienic maintenance near Jayamahal, East",
+      "location": "Jayamahal, East"
+    },
+    {
+      "x": 0.8994,
+      "y": -0.1364,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Chikkalasandra, South",
+      "location": "Chikkalasandra, South"
+    },
+    {
+      "x": 0.1147,
+      "y": 0.1435,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Others near BTM Layout, South",
+      "location": "BTM Layout, South"
+    },
+    {
+      "x": 0.0954,
+      "y": 0.0713,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Panhandling at SOUTH CONDUIT BOULEVARD, BROOKLYN",
+      "location": "SOUTH CONDUIT BOULEVARD, BROOKLYN"
+    },
+    {
+      "x": 0.1036,
+      "y": 0.3744,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Sunkenahalli, South",
+      "location": "Sunkenahalli, South"
+    },
+    {
+      "x": 0.1345,
+      "y": -0.0505,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "WALL at BEACH   60 STREET, QUEENS",
+      "location": "BEACH   60 STREET, QUEENS"
+    },
+    {
+      "x": 0.0146,
+      "y": -0.0023,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "APARTMENT ONLY at CLARENDON ROAD, BROOKLYN",
+      "location": "CLARENDON ROAD, BROOKLYN"
+    },
+    {
+      "x": 0.0141,
+      "y": -0.0139,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Trash at CALDWELL AVENUE, QUEENS",
+      "location": "CALDWELL AVENUE, QUEENS"
+    },
+    {
+      "x": 0.1298,
+      "y": 0.1484,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Unhygienic premises in Hotel etc near Sudduguntepalya, South",
+      "location": "Sudduguntepalya, South"
+    },
+    {
+      "x": 0.1279,
+      "y": 0.4365,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Burning of Garbage in Open Space near A.Narayanapura, Mahadevapura",
+      "location": "A.Narayanapura, Mahadevapura"
+    },
+    {
+      "x": 0.7979,
+      "y": -0.0746,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Vasanth Nagar, East",
+      "location": "Vasanth Nagar, East"
+    },
+    {
+      "x": 0.0191,
+      "y": 0.0009,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Removal Request at VAN WYCK EXPRESSWAY, QUEENS",
+      "location": "VAN WYCK EXPRESSWAY, QUEENS"
+    },
+    {
+      "x": 0.0168,
+      "y": -0.0124,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at REV JAMES POLITE AVENUE, BRONX",
+      "location": "REV JAMES POLITE AVENUE, BRONX"
+    },
+    {
+      "x": 0.887,
+      "y": -0.1322,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Sunkenahalli, South",
+      "location": "Sunkenahalli, South"
+    },
+    {
+      "x": 0.7105,
+      "y": -0.0904,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Horamavu, Mahadevapura",
+      "location": "Horamavu, Mahadevapura"
+    },
+    {
+      "x": 0.6638,
+      "y": -0.1173,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Street Light Not Working near Jnanabharathi Ward, RRNagar",
+      "location": "Jnanabharathi Ward, RRNagar"
+    },
+    {
+      "x": 0.1053,
+      "y": 0.385,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near K.R.Puram, Mahadevapura",
+      "location": "K.R.Puram, Mahadevapura"
+    },
+    {
+      "x": 0.0828,
+      "y": 0.3417,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Chamrajpet, West",
+      "location": "Chamrajpet, West"
+    },
+    {
+      "x": 0.0125,
+      "y": -0.0097,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Banging/Pounding at KISSENA BOULEVARD, QUEENS",
+      "location": "KISSENA BOULEVARD, QUEENS"
+    },
+    {
+      "x": 0.7105,
+      "y": -0.0904,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Horamavu, Mahadevapura",
+      "location": "Horamavu, Mahadevapura"
+    },
+    {
+      "x": 0.07,
+      "y": 0.0189,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Road side drains near Jnanabharathi Ward, RRNagar",
+      "location": "Jnanabharathi Ward, RRNagar"
+    },
+    {
+      "x": 0.0988,
+      "y": 0.0437,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Dead animal(s) near Uttarahalli, Bommanahalli",
+      "location": "Uttarahalli, Bommanahalli"
+    },
+    {
+      "x": 0.0616,
+      "y": 0.0276,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Footpath near Chamrajpet, West",
+      "location": "Chamrajpet, West"
+    },
+    {
+      "x": 0.809,
+      "y": -0.1417,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Dodda Bidarkallu, RRNagar",
+      "location": "Dodda Bidarkallu, RRNagar"
+    },
+    {
+      "x": 0.58,
+      "y": -0.0507,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Street Light Not Working near Rajarajeshwari Nagar, RRNagar",
+      "location": "Rajarajeshwari Nagar, RRNagar"
+    },
+    {
+      "x": 0.1379,
+      "y": -0.0519,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "MOLD at 95 STREET, QUEENS",
+      "location": "95 STREET, QUEENS"
+    },
+    {
+      "x": 0.0185,
+      "y": -0.0163,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Sidewalk at FLATBUSH AVENUE EXTENSION, BROOKLYN",
+      "location": "FLATBUSH AVENUE EXTENSION, BROOKLYN"
+    },
+    {
+      "x": 0.0772,
+      "y": 0.3351,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Chikpete, West",
+      "location": "Chikpete, West"
+    },
+    {
+      "x": 0.0622,
+      "y": 0.0705,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Debris Removal / Construction Material near Deepanjali Nagar, South",
+      "location": "Deepanjali Nagar, South"
+    },
+    {
+      "x": 0.0982,
+      "y": 0.0606,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Dead animal(s) near Arakere, Bommanahalli",
+      "location": "Arakere, Bommanahalli"
+    },
+    {
+      "x": 0.1433,
+      "y": -0.0465,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "BASIN/SINK at ELIZABETH STREET, MANHATTAN",
+      "location": "ELIZABETH STREET, MANHATTAN"
+    },
+    {
+      "x": 0.1122,
+      "y": -0.0141,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "ENTIRE BUILDING at EAST  236 STREET, BRONX",
+      "location": "EAST  236 STREET, BRONX"
+    },
+    {
+      "x": 0.2058,
+      "y": 0.7943,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Jakkur, Yelahanka",
+      "location": "Jakkur, Yelahanka"
+    },
+    {
+      "x": 0.134,
+      "y": -0.0371,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Inadequate Sweeping at 160 STREET, QUEENS",
+      "location": "160 STREET, QUEENS"
+    },
+    {
+      "x": 0.0802,
+      "y": -0.0336,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Hydrant at 81 STREET, QUEENS",
+      "location": "81 STREET, QUEENS"
+    },
+    {
+      "x": 0.0976,
+      "y": 0.0664,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Potholes near Puttenahalli, Bommanahalli",
+      "location": "Puttenahalli, Bommanahalli"
+    },
+    {
+      "x": 0.0094,
+      "y": -0.0082,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "CABINET at SEDGWICK AVENUE, BRONX",
+      "location": "SEDGWICK AVENUE, BRONX"
+    },
+    {
+      "x": 0.1001,
+      "y": -0.0394,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Commercial Overnight Parking at 224 STREET, QUEENS",
+      "location": "224 STREET, QUEENS"
+    },
+    {
+      "x": 0.0896,
+      "y": 0.0851,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Other Khata / ekhata issues near Gali Anjaneya Swamy Temple Ward, South",
+      "location": "Gali Anjaneya Swamy Temple Ward, South"
+    },
+    {
+      "x": 0.1506,
+      "y": -0.0565,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Lead Kit at AINSLIE STREET, BROOKLYN",
+      "location": "AINSLIE STREET, BROOKLYN"
+    },
+    {
+      "x": 0.1165,
+      "y": 0.1396,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Potholes near Vignana Nagar, Mahadevapura",
+      "location": "Vignana Nagar, Mahadevapura"
+    },
+    {
+      "x": 0.7643,
+      "y": -0.1153,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Someshwara, Yelahanka",
+      "location": "Someshwara, Yelahanka"
+    },
+    {
+      "x": 0.1909,
+      "y": -0.0317,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "OUTLET/SWITCH at WEST  183 STREET, BRONX",
+      "location": "WEST  183 STREET, BRONX"
+    },
+    {
+      "x": 0.0129,
+      "y": -0.0116,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "No Access at AVENUE Y, BROOKLYN",
+      "location": "AVENUE Y, BROOKLYN"
+    },
+    {
+      "x": 0.794,
+      "y": -0.0409,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Deepanjali Nagar, South",
+      "location": "Deepanjali Nagar, South"
+    },
+    {
+      "x": 0.8813,
+      "y": -0.1666,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Mahalakshmipuram, West",
+      "location": "Mahalakshmipuram, West"
+    },
+    {
+      "x": 0.0562,
+      "y": -0.023,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Posted Parking Sign Violation at DEAN STREET, BROOKLYN",
+      "location": "DEAN STREET, BROOKLYN"
+    },
+    {
+      "x": 0.7654,
+      "y": -0.0572,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Maruthi Seva Nagar, East",
+      "location": "Maruthi Seva Nagar, East"
+    },
+    {
+      "x": 0.0809,
+      "y": 0.3485,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Nagarabhavi, West",
+      "location": "Nagarabhavi, West"
+    },
+    {
+      "x": 0.1474,
+      "y": 0.018,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Others near Dodda Bidarkallu, RRNagar",
+      "location": "Dodda Bidarkallu, RRNagar"
+    },
+    {
+      "x": 0.1916,
+      "y": 0.0923,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Segregation of waste is not done near Neelasandra, East",
+      "location": "Neelasandra, East"
+    },
+    {
+      "x": 0.0127,
+      "y": -0.0125,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Commercial Overnight Parking at 28 AVENUE, QUEENS",
+      "location": "28 AVENUE, QUEENS"
+    },
+    {
+      "x": 0.0175,
+      "y": -0.0186,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at 86 AVENUE, QUEENS",
+      "location": "86 AVENUE, QUEENS"
+    },
+    {
+      "x": 0.0851,
+      "y": -0.0355,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Blocked Hydrant at FRANKLIN STREET, BROOKLYN",
+      "location": "FRANKLIN STREET, BROOKLYN"
+    },
+    {
+      "x": 0.7979,
+      "y": -0.1299,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Uttarahalli, Bommanahalli",
+      "location": "Uttarahalli, Bommanahalli"
+    },
+    {
+      "x": 0.0743,
+      "y": -0.0356,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at 127 STREET, QUEENS",
+      "location": "127 STREET, QUEENS"
+    },
+    {
+      "x": 0.9253,
+      "y": -0.1616,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Kammanahalli, East",
+      "location": "Kammanahalli, East"
+    },
+    {
+      "x": 0.0174,
+      "y": -0.0185,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at RUTLEDGE AVENUE, QUEENS",
+      "location": "RUTLEDGE AVENUE, QUEENS"
+    },
+    {
+      "x": 0.1266,
+      "y": 0.0113,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "Potholes near Hemmigepura, RRNagar",
+      "location": "Hemmigepura, RRNagar"
+    },
+    {
+      "x": 0.1338,
+      "y": -0.052,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Parking Permit Improper Use at PRESIDENT STREET, BROOKLYN",
+      "location": "PRESIDENT STREET, BROOKLYN"
+    },
+    {
+      "x": 0.0161,
+      "y": -0.0078,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Electrical Wiring Defective/Exposed at BEECH TERRACE, BRONX",
+      "location": "BEECH TERRACE, BRONX"
+    },
+    {
+      "x": 0.0403,
+      "y": 0.0369,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Stray dog related complaints near Horamavu, Mahadevapura",
+      "location": "Horamavu, Mahadevapura"
+    },
+    {
+      "x": 0.0508,
+      "y": 0.0406,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Animal birth control/neutering of stray dogs near Shanthala Nagar, East",
+      "location": "Shanthala Nagar, East"
+    },
+    {
+      "x": 0.174,
+      "y": 0.037,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "ekhata approval pending with ARO near Jalahalli, RRNagar",
+      "location": "Jalahalli, RRNagar"
+    },
+    {
+      "x": 0.0146,
+      "y": -0.0142,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "CEILING at 4 AVENUE, BROOKLYN",
+      "location": "4 AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.7789,
+      "y": -0.0743,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Hoysala Nagar, East",
+      "location": "Hoysala Nagar, East"
+    },
+    {
+      "x": 0.2521,
+      "y": 0.819,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near C.V.Raman Nagar, East",
+      "location": "C.V.Raman Nagar, East"
+    },
+    {
+      "x": 0.0982,
+      "y": 0.0494,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Complaint against SW collector/ SWM official for violation of SWM Rules near Konanakunte, Bommanahalli",
+      "location": "Konanakunte, Bommanahalli"
+    },
+    {
+      "x": 0.0155,
+      "y": -0.0152,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Pothole at 1 AVENUE, BROOKLYN",
+      "location": "1 AVENUE, BROOKLYN"
+    },
+    {
+      "x": 0.2171,
+      "y": 0.8913,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Doddanekkundi, Mahadevapura",
+      "location": "Doddanekkundi, Mahadevapura"
+    },
+    {
+      "x": 0.1394,
+      "y": 0.3778,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near J.P.Nagar, South",
+      "location": "J.P.Nagar, South"
+    },
+    {
+      "x": 0.0632,
+      "y": 0.3905,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage dump near Tilak Nagara, Jayanagar",
+      "location": "Tilak Nagara, Jayanagar"
+    },
+    {
+      "x": 0.0145,
+      "y": -0.0123,
+      "topic_id": 6,
+      "topic_label": "Parking & Traffic Violations",
+      "text_preview": "Litter at QUEENS",
+      "location": "QUEENS"
+    },
+    {
+      "x": 0.0116,
+      "y": -0.0066,
+      "topic_id": 2,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "SLOW LEAK at GRAND CONCOURSE, BRONX",
+      "location": "GRAND CONCOURSE, BRONX"
+    },
+    {
+      "x": 0.1023,
+      "y": 0.0413,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Issues Related to Parks/Medians/Circles/Island. near Uttarahalli, Bommanahalli",
+      "location": "Uttarahalli, Bommanahalli"
+    },
+    {
+      "x": 0.0957,
+      "y": -0.0181,
+      "topic_id": 4,
+      "topic_label": "Noise & Environmental Nuisance",
+      "text_preview": "Loud Music/Party at EAST 171 STREET, BRONX",
+      "location": "EAST 171 STREET, BRONX"
+    },
+    {
+      "x": 0.1279,
+      "y": 0.0153,
+      "topic_id": 7,
+      "topic_label": "Rrnagar / Nagar Rrnagar / Rajarajeshwari",
+      "text_preview": "water stagnation near Jnanabharathi Ward, RRNagar",
+      "location": "Jnanabharathi Ward, RRNagar"
+    },
+    {
+      "x": 0.2392,
+      "y": 0.9176,
+      "topic_id": 1,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage vehicle not arrived near Varalakshmi Nagar, Byatarayanapura",
+      "location": "Varalakshmi Nagar, Byatarayanapura"
+    },
+    {
+      "x": 0.0517,
+      "y": 0.0422,
+      "topic_id": 5,
+      "topic_label": "Trees, Parks & Animal Control",
+      "text_preview": "Debris Removal / Construction Material near Rajaji Nagar, West",
+      "location": "Rajaji Nagar, West"
+    },
+    {
+      "x": 0.1493,
+      "y": 0.4008,
+      "topic_id": 3,
+      "topic_label": "Solid Waste & Sanitation",
+      "text_preview": "Garbage thrown in storm water drain near Benniganahalli, East",
+      "location": "Benniganahalli, East"
+    },
+    {
+      "x": 0.9029,
+      "y": -0.1525,
+      "topic_id": 0,
+      "topic_label": "Streetlight & Electrical",
+      "text_preview": "Street Light Not Working near Kottigepalya, RRNagar",
+      "location": "Kottigepalya, RRNagar"
+    }
+  ]
+}

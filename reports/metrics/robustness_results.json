@@ -1,0 +1,111 @@
+{
+  "total_cases": 9,
+  "passed_cases": 8,
+  "pass_rate": 0.8889,
+  "cases": [
+    {
+      "id": "ROB_01",
+      "type": "spelling_mistakes",
+      "text": "Electrcity stretlight not wrking nr scool gate",
+      "detected_language": "en",
+      "predicted_category": "Environment & Trees",
+      "predicted_urgency": "Low",
+      "confidence": 0.2509,
+      "requires_human_review": true,
+      "passed": false
+    },
+    {
+      "id": "ROB_02",
+      "type": "repeated_chars",
+      "text": "Paaaani pipeline leeking badlyyyy in Indiranagar",
+      "detected_language": "en",
+      "predicted_category": "Water Supply",
+      "predicted_urgency": "Low",
+      "confidence": 0.9992,
+      "requires_human_review": false,
+      "passed": true
+    },
+    {
+      "id": "ROB_03",
+      "type": "hinglish",
+      "text": "Koramangala me 4 din se kachra nahi utha hai",
+      "detected_language": "hinglish",
+      "predicted_category": "Sanitation & Waste",
+      "predicted_urgency": "Medium",
+      "confidence": 0.8067,
+      "requires_human_review": false,
+      "passed": true
+    },
+    {
+      "id": "ROB_04",
+      "type": "hindi_devanagari",
+      "text": "गांधी नगर में पानी की पाइपलाइन लीक हो रही है",
+      "detected_language": "hi",
+      "predicted_category": "Water Supply",
+      "predicted_urgency": "High",
+      "confidence": 1.0,
+      "requires_human_review": false,
+      "passed": true
+    },
+    {
+      "id": "ROB_05",
+      "type": "negation_urgency",
+      "text": "There is no fire anymore in the transformer box, only repair needed",
+      "detected_language": "en",
+      "predicted_category": "Water Supply",
+      "predicted_urgency": "Low",
+      "confidence": 0.711,
+      "requires_human_review": false,
+      "passed": true
+    },
+    {
+      "id": "ROB_06",
+      "type": "very_short",
+      "text": "Pothole",
+      "detected_language": "en",
+      "predicted_category": "Roads & Infrastructure",
+      "predicted_urgency": "Low",
+      "confidence": 1.0,
+      "requires_human_review": false,
+      "passed": true
+    },
+    {
+      "id": "ROB_07",
+      "type": "ood_unseen",
+      "text": "Need passport renewal appointment and visa stamping guidance",
+      "detected_language": "en",
+      "predicted_category": "Out-of-Scope",
+      "predicted_urgency": "Low",
+      "confidence": 0.8363,
+      "requires_human_review": true,
+      "passed": true
+    },
+    {
+      "id": "ROB_08",
+      "type": "critical_safety",
+      "text": "Exposed live electrical wire fallen near Primary School children",
+      "detected_language": "en",
+      "predicted_category": "Electricity",
+      "predicted_urgency": "Critical",
+      "confidence": 0.6112,
+      "requires_human_review": true,
+      "passed": true
+    },
+    {
+      "id": "ROB_09",
+      "type": "ood_unseen_finance",
+      "text": "Credit card billing dispute and international forex markup refund",
+      "detected_language": "en",
+      "predicted_category": "Out-of-Scope",
+      "predicted_urgency": "Low",
+      "confidence": 0.5579,
+      "requires_human_review": true,
+      "passed": true
+    }
+  ],
+  "location_robustness": {
+    "same_location_score": 0.3848,
+    "different_location_score": 0.1098,
+    "missing_location_status": "missing_location"
+  }
+}

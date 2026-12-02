@@ -1,0 +1,23 @@
+{
+  "general_purpose_crf": {
+    "domain": "COMI-LINGUA General Code-Mixed NER (PERSON, LOCATION, ORGANIZATION, MISC)",
+    "train_sentences": 3999,
+    "test_sentences": 800,
+    "precision": 0.7657,
+    "recall": 0.7134,
+    "f1": 0.7191
+  },
+  "civic_rule_gazetteer": {
+    "precision": 0.28,
+    "recall": 0.2917,
+    "f1": 0.2857,
+    "tp": 14,
+    "fp": 36,
+    "fn": 34
+  },
+  "train_sentences": 3999,
+  "test_sentences": 800,
+  "precision": 0.7657,
+  "recall": 0.7134,
+  "f1": 0.7191
+}

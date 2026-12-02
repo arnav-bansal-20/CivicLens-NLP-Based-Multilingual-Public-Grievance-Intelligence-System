@@ -1,0 +1,16 @@
+text,category,author_type
+"Electrical wire broken and hanging on road",Electricity,curated_training_supplement
+"Sparking transformer box near market",Electricity,curated_training_supplement
+"Live power cable snapped near building",Electricity,curated_training_supplement
+"Main drinking water pipe burst and leaking",Water Supply,curated_training_supplement
+"No tap water coming since morning",Water Supply,curated_training_supplement
+"Deep pothole on main road causing traffic",Roads & Infrastructure,curated_training_supplement
+"Broken footpath slabs near bus stand",Roads & Infrastructure,curated_training_supplement
+"Overflowing sewage manhole on street",Drainage & Sewage,curated_training_supplement
+"Blocked storm water drain flooding lane",Drainage & Sewage,curated_training_supplement
+"Garbage pile not cleared for days",Sanitation & Waste,curated_training_supplement
+"Dengue mosquito breeding in stagnant drain",Public Health,curated_training_supplement
+"Stray dog menace chasing pedestrians",Public Safety,curated_training_supplement
+"Tree branch fallen across footpath",Environment & Trees,curated_training_supplement
+"Traffic signal not working at junction",Transportation & Traffic,curated_training_supplement
+"Need birth certificate correction",Other,curated_training_supplement

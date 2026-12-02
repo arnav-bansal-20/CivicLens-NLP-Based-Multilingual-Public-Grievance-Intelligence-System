@@ -1,0 +1,108 @@
+{
+  "total_complaints": 40000,
+  "duplicate_exact_texts": 18112,
+  "vocab_size": 6714,
+  "avg_word_length": 7.65,
+  "median_word_length": 7.0,
+  "category_distribution": {
+    "Electricity": 9077,
+    "Sanitation & Waste": 8090,
+    "Roads & Infrastructure": 4408,
+    "Other": 4162,
+    "Environment & Trees": 4013,
+    "Water Supply": 3782,
+    "Transportation & Traffic": 2509,
+    "Public Health": 1941,
+    "Drainage & Sewage": 1501,
+    "Public Safety": 517
+  },
+  "source_distribution": {
+    "BBMP": 25000,
+    "NYC311": 15000
+  },
+  "top_unigrams": [
+    [
+      "near",
+      25020
+    ],
+    [
+      "street",
+      15092
+    ],
+    [
+      "light",
+      8380
+    ],
+    [
+      "attended",
+      8237
+    ],
+    [
+      "working",
+      8212
+    ],
+    [
+      "garbage",
+      6567
+    ],
+    [
+      "avenue",
+      5669
+    ],
+    [
+      "nagar",
+      5234
+    ],
+    [
+      "brooklyn",
+      4828
+    ],
+    [
+      "resolved",
+      3724
+    ]
+  ],
+  "top_bigrams": [
+    [
+      "street light",
+      8354
+    ],
+    [
+      "working near",
+      8184
+    ],
+    [
+      "light working",
+      8155
+    ],
+    [
+      "garbage dump",
+      2852
+    ],
+    [
+      "dump near",
+      2850
+    ],
+    [
+      "vehicle arrived",
+      2727
+    ],
+    [
+      "garbage vehicle",
+      2724
+    ],
+    [
+      "arrived near",
+      2710
+    ],
+    [
+      "street brooklyn",
+      2213
+    ],
+    [
+      "avenue bronx",
+      1804
+    ]
+  ],
+  "devanagari_font_used": "/System/Library/Fonts/Kohinoor.ttc"
+}

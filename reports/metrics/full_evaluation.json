@@ -1,0 +1,110 @@
+{
+  "risk_coverage_curve": [
+    {
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "selective_accuracy": 0.9897,
+      "risk": 0.0103
+    },
+    {
+      "threshold": 0.3,
+      "coverage": 0.9989,
+      "selective_accuracy": 0.9907,
+      "risk": 0.0093
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.9959,
+      "selective_accuracy": 0.993,
+      "risk": 0.007
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.9925,
+      "selective_accuracy": 0.9948,
+      "risk": 0.0052
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.9906,
+      "selective_accuracy": 0.9959,
+      "risk": 0.0041
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.9877,
+      "selective_accuracy": 0.9968,
+      "risk": 0.0032
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.981,
+      "selective_accuracy": 0.9984,
+      "risk": 0.0016
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.9603,
+      "selective_accuracy": 0.9991,
+      "risk": 0.0009
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.9162,
+      "selective_accuracy": 0.9994,
+      "risk": 0.0006
+    }
+  ],
+  "freeform_staff_remarks_eval": {
+    "samples": 928,
+    "accuracy": 0.3761,
+    "macro_f1": 0.2455
+  },
+  "multilingual_benchmark_by_language": {
+    "en": {
+      "samples": 13,
+      "accuracy": 0.6154,
+      "macro_f1": 0.4567
+    },
+    "hi": {
+      "samples": 5,
+      "accuracy": 0.8,
+      "macro_f1": 0.6667
+    },
+    "hinglish": {
+      "samples": 6,
+      "accuracy": 0.6667,
+      "macro_f1": 0.5
+    }
+  },
+  "clustering_comparison": [
+    {
+      "method": "LDA",
+      "n_topics": 8,
+      "umass_coherence": -2.5198,
+      "silhouette": null,
+      "davies_bouldin": null
+    },
+    {
+      "method": "NMF",
+      "n_topics": 8,
+      "umass_coherence": -1.6321,
+      "silhouette": null,
+      "davies_bouldin": null
+    },
+    {
+      "method": "KMeans (Norm SVD)",
+      "n_topics": 8,
+      "umass_coherence": null,
+      "silhouette": 0.2726,
+      "davies_bouldin": 1.956
+    },
+    {
+      "method": "DBSCAN (Cosine Norm SVD)",
+      "n_topics": 11,
+      "umass_coherence": null,
+      "silhouette": 0.1076,
+      "davies_bouldin": 1.5583
+    }
+  ]
+}

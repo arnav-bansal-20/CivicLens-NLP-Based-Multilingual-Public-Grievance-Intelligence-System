@@ -1,0 +1,27 @@
+# Environments & dependencies
+.venv/
+venv/
+env/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# OS & Python caches
+__MACOSX/
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Local data & SQLite runtime DB (reproducible via scripts/)
+data/raw/
+data/interim/
+data/processed/
+data/splits/
+data/civiclens.db
+models/*.pt
+models/*.joblib
+tmp/
